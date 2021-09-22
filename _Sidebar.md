@@ -1,12 +1,12 @@
 # What is this project?
 
-* [The project]
-* [School information]
-* [The team]
+* [The project]()
+* [School information]()
+* [The team]()
 
 # Userstories
 
-* [us1]
+* [us1]()
 
 ## Coding information
 
@@ -14,4 +14,4 @@
 
 ## Hardware information
 
-* [Hardware documentation]
+* [Hardware documentation]()
