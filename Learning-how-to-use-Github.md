@@ -1,0 +1,1 @@
+https://github.com/HU-ICT-LAB/RobotWars/issues/19
