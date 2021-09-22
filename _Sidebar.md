@@ -1,8 +1,8 @@
 # What is this project?
 
-* [The project]()
+* [The project](https://github.com/HU-ICT-LAB/RobotWars/wiki)
 * [School information]()
-* [The team]()
+* [The team](https://www.youtube.com/watch?v=PfYnvDL0Qcw)
 
 # Userstories
 
