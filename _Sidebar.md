@@ -6,7 +6,7 @@
 
 # Userstories
 
-* [us1]()
+* [How to use github for this project](https://github.com/HU-ICT-LAB/RobotWars/wiki/Learning-how-to-use-Github)
 
 ## Coding information
 
