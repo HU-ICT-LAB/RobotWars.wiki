@@ -24,9 +24,9 @@
 
 ## Game Server
 
-* [Server Specifications] (coming soon)
+* [Server/Network Specifications] (coming soon)
 
-* [Server technologies] (coming soon)
+* [Server/Network technologies] (coming soon)
 
 
 ## Connection capability
