@@ -24,6 +24,7 @@
 
 ## Connectivity
 
+* [Connect multiple RoboMasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-will-we-connect-multiple-RoboMasters-to-a-single-point-and-what-will-be-the-requirements)
 
 ## Coding information
 
