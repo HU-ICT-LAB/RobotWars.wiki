@@ -21,6 +21,14 @@
 
 </details>
 
+
+## Game Server
+
+* [Server Specifications] (coming soon)
+
+* [Server technologies] (coming soon)
+
+
 ## Connection capability
 
 
