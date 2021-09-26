@@ -21,7 +21,7 @@
 
 </details>
 
-## Connection capabilaty
+## Connection capability
 
 
 
