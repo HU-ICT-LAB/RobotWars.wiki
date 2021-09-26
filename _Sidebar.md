@@ -22,15 +22,7 @@
 </details>
 
 
-## Game Server
-
-* [Server/Network Specifications] (coming soon)
-
-* [Server/Network technologies] (coming soon)
-
-
-## Connection capability
-
+## Connectivity
 
 
 ## Coding information
