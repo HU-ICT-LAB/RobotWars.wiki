@@ -12,7 +12,7 @@ The router also allows us to give each RoboMaster a fixed ip, this way we can te
 
 This can be done in the router settings, DHCP → Address Reservation → Add New → Fill in the MAC address of the RoboMaster and the desired IP address.
 
-## How much bandwith is going to be used?
+## How much bandwidth is going to be used?
 
 According to the RoboMasters' specs the video bitrate is 6Mbps. If we want to send all video feeds of the three RoboMasters we only need 18Mbps. Since our router is capable of 300Mbps we will have enough bandwith left for all of the other data that needs to be transferred and for extra devices such as a laptop or mobile phone to control the RoboMasters.
 
