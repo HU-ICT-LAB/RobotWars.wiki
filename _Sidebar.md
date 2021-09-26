@@ -1,4 +1,4 @@
-# What is this project?
+# Project information?
 
 * [The project](https://github.com/HU-ICT-LAB/RobotWars/wiki)
 * [School information]()
