@@ -2,6 +2,8 @@
 
 **What can you expect from this wiki?**
 
+* General project information
+* Team information
 * Learn how to setup this project
-* Learn about the hardware requirements
+* Learn about the network requirements
 
