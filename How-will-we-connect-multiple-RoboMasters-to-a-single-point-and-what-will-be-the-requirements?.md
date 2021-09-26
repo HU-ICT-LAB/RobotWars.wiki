@@ -1,3 +1,5 @@
+**Issues:** [#4](../issues/4) [#12](../issues/12)
+
 ## Connect multiple RoboMasters to one single point
 
 We need to know how we can connect all of the robomasters to a single point. Since the robots can be controlled by 2.4ghz, 5.1ghz and 5.8ghz which are all wifi frequencies the most viable option would be to just use any standard wifi capable router. We have this [old tp-link router](https://www.tp-link.com/nl/home-networking/wifi-router/tl-wr841n/) laying around which will do the job.
