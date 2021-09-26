@@ -6,6 +6,8 @@ We need to know how we can connect all of the robomasters to a single point. Sin
 
 If a RoboMaster is connected to a router instead of directly via wifi there will be a slight increase in latency. According to the RoboMasters' [spec sheet](https://www.dji.com/nl/robomaster-s1/specs) the latency will be increased by 20-40 milliseconds which is negligible.
 
+The router also allows us to give each RoboMaster a fixed ip, this way we can tell the router that RoboMaster 1 always has the ip 192.168.1.101 and RoboMaster 2 always has the ip 192.168.1.102 etcetera. This can be done in the router settings, DHCP → Address Reservation → Add New → Fill in the MAC address of the RoboMaster and the desired IP address.
+
 ## How much bandwith is going to be used?
 
 According to the RoboMasters' specs the video bitrate is 6Mbps. If we want to send all video feeds of the three RoboMasters we only need 18Mbps. Since our router is capable of 300Mbps we will have enough bandwith left for all of the other data that needs to be transferred and for extra devices such as a laptop or mobile phone to control the RoboMasters.
