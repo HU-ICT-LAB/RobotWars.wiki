@@ -1,11 +1,11 @@
 # Introduction: The problem
-![S1-EP lineup](https://i.ibb.co/YkH7KCk/Robomaster-S1-EP-lineup.png)
+![S1-EP lineup](https://i.ibb.co/VVD8KCk/Robomaster-S1-EP-lineup.png)
 
 In june 2019 DJI released the RoboMaster S1, aimed at introducing robotics to young children,  
 the programming freedom is limited to the accompanied app which supports scratch-blocks and a limited version of Python.
 
 About a year later DJI released the RoboMaster EP, standing for Educational Pack. It's release was accompanied with an opensource Python SDK that runs on another computer and connects to the robot using simple TCP/UDP network traffic.  
-Naturally we (and many others) assumed the API was for the the whole RoboMaster lineup, but unfortunately it isn't and the S1 refuses to connect.
+Naturally we (and many others) assumed the API was for the the whole RoboMaster lineup, but unfortunately it isn't and the S1 refuses to connect.  
 The community has found the two models to be technically very similar and DJI could probably add the feature with a firmware update,
 DJI's motivation to not do so is outside the scope of this project.
 
@@ -17,10 +17,10 @@ This demo is from [@Bruno Albuquerque](https://github.com/brunoga) who is at the
 He has published a guide on his website:  
 https://www.bug-br.org.br/s1_sdk_hack.zip  
 The guide is easy to follow, includes all the needed files (it isn't that much), and an explanation how and why the hack works.  
-This seems to have become the basis in the community, multiple examples can be found around the internet where people have successfully applied the hack.  
-By following this the user can use the normal Python SDK (including the vision module).
-The EP's arm can obviously not be used, but the blaster can,  
-the app still works as normal and recognizes the robot as an S1.
+This seems to have become the basis in the community, multiple examples can be found around the internet where people have successfully applied the hack.
+
+By adding the API, the user can control all the actuators and read all the sensors (including the vision module).  
+The app still works as normal and recognizes the robot as an S1.
 
 # How it works
 The RoboMaster app allow users to execute Python code on the robot, the Python interpreter is limited but DJI left a spot open which can be used to import the Python build-in modules, subprocess can be used to execute commands and discover some things:  
@@ -37,11 +37,12 @@ builtins=root_me('builtins')
 subprocess=root_me('subprocess')
 proc=subprocess.Popen('/system/bin/adb_en.sh',shell=True,executable='/system/bin/sh',stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 ```
-Then uploading SDK files from the RoboMaster EP, minimal modifications for the S1, adds the API on the S1.  
-As you can see DJI could add these files with a simple firmware update.
+Then uploading SDK files from the RoboMaster EP, with minimal modifications for the S1, adds the API on the S1.  
+(As you can see DJI could add these files with a simple firmware update.)
 
 # Risks
 The procedure has been done by multiple people and I haven't found anyone where this hasn't worked,  
-but there is of course a risk something will break, warranty will probably be voided.  
-Another risk is that DJI might patch it and prevent users from getting future updates, this was also Bruno Albuquerque's concern  
+but there is of course a risk something will break, plus warranty will probably be voided.
+
+Another risk is that DJI might patch it and prevent users from getting future updates, this was also Bruno Albuquerque's concern,  
 but to be fair this hasn't happened yet while it's been public for 7 months as of now, and there have been firmware updates from DJI.
