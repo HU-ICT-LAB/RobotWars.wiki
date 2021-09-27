@@ -5,7 +5,7 @@ This page contains detailed descriptions about the many different hardware modul
 ## Sections
 * [Omniwheels](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details#omniwheels)
 * [Blaster](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details#blaster)
-* Interface HUB
+* [Interface HUB](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details#interface-hub)
 
 ## Omniwheels
 
