@@ -12,15 +12,10 @@ The four omni-directional wheels (or "Mecanum wheels") are what allows the S1 to
 There are two types of omni-wheels:
 
 | Left facing omni-wheels    | Right facing omni-wheels  |
-| ------------- |:-------------:| 
-| col 3 is      | right-aligned | 
-| col 2 is      | centered      | 
+| :-------------: |:-------------:| 
+| (INSERT IMAGE LEFT WHEEL HERE)            | (INSERT IMAGE RIGHT WHEEL HERE) | 
+| (INSERT IMAGE LEFT WHEEL ICON HERE)       | (INSERT IMAGE RIGHT WHEEL ICON HERE)      | 
 
-> 
->> (INSERT IMAGE LEFT WHEEL HERE)
-
-> 
->> (INSERT IMAGE RIGHT WHEEL HERE)
 
 (INSERT IMAGE OF FULL WHEEL OVERVIEW HERE)
 
