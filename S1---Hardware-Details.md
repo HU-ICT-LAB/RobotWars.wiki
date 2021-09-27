@@ -10,10 +10,16 @@ This page contains detailed descriptions about the many different hardware modul
 ## Omni-wheels 
 The four omni-directional wheels (or "Mecanum wheels") are what allows the S1 to move in all directions without having to turn. 
 There are two types of omni-wheels:
-> Left facing omni-wheels
+
+| Left facing omni-wheels    | Right facing omni-wheels  |
+| ------------- |:-------------:| 
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      | 
+
+> 
 >> (INSERT IMAGE LEFT WHEEL HERE)
 
-> Right facing omni-wheels
+> 
 >> (INSERT IMAGE RIGHT WHEEL HERE)
 
 (INSERT IMAGE OF FULL WHEEL OVERVIEW HERE)
