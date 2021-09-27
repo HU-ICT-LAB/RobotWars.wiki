@@ -1,4 +1,5 @@
 Issues: [#4](../issues/4) [#8](../issues/8)
+RoboMasterPy link: https://github.com/nanmu42/robomasterpy/tree/master/robomasterpy 
 
 # RoboMasterPy Library
 
