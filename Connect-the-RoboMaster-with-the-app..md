@@ -19,4 +19,4 @@ After clicking on the connect button, you'll have to click on Connection via Wi-
 After clicking on the connect button, you'll have to click on Connection via router. Then you need to follow the instructions that are given.
 [[wiki_pictures/router_connect_no_qr]]
 Once you have enter the password of the router you will see a QR-code.
-![Router connect with qr code](wiki_pictures/router_connect_qr)
+![Router connect with qr code]([wiki_pictures/router_connect_qr])
