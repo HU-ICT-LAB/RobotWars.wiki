@@ -13,7 +13,7 @@ After downloading the app you need to create an account or login to your account
 
 ## Connection via wifi
 After clicking on the connect button, you'll have to click on Connection via Wi-Fi. Then you need to follow the instructions that are given.
-[wiki_pictures/wifi_connect]
+![wiki_pictures/wifi_connect]
 
 ## Connection via router
 After clicking on the connect button, you'll have to click on Connection via router. Then you need to follow the instructions that are given.
