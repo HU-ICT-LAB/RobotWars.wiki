@@ -3,7 +3,7 @@
 **What can you expect from this wiki?**
 
 * General project information
+* Learn about all of the requirements
 * Team information
 * Learn how to setup this project
-* Learn about the network requirements
 
