@@ -7,7 +7,7 @@
 
 Set up the robomaster
 
-TODO; [link]()
+TODO; [link](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app.)
 ### Step 2
 
 Run following script;
