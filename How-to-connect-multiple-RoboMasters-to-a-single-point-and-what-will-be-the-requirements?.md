@@ -14,6 +14,6 @@ This can be done in the router settings, DHCP → Address Reservation → Add Ne
 
 ## How much bandwidth is going to be used?
 
-According to the RoboMasters' specs the video bitrate is 6Mbps. If we want to send all video feeds of the three RoboMasters we only need 18Mbps. Since our router is capable of 300Mbps we will have enough bandwith left for all of the other data that needs to be transferred and for extra devices such as a laptop or mobile phone to control the RoboMasters.
+According to the RoboMasters' specs the video bitrate is 6Mbps, this will be the biggest part of data per robomaster. If we want to send all video feeds of the three RoboMasters we only need 18Mbps. Since our router is capable of 300Mbps we will have enough bandwith left for all of the other data that needs to be transferred and for extra devices such as a laptop or mobile phone to control the RoboMasters.
 
 ![Robomasters, laptop and mobile phone connected router](https://i.ibb.co/k82p8YR/Router-and-robomasters-and-devices.png)  
