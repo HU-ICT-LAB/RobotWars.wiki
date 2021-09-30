@@ -13,6 +13,7 @@ After downloading the app you need to create an account or login to your account
 
 ## Connection via wifi
 After clicking on the connect button, you'll have to click on Connection via Wi-Fi. Then you need to follow the instructions that are given.
+
 ![wifi connect](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/wifi_connect.PNG)
 
 ## Connection via router
