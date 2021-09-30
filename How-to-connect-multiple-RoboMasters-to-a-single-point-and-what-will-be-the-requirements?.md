@@ -1,4 +1,4 @@
-**Issues:** [#4](../issues/4) [#12](../issues/12)
+**Issues:** [#4](../issues/4)
 
 ## Connect multiple RoboMasters to one single point
 
