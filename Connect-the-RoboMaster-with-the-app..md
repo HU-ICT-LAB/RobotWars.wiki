@@ -18,6 +18,7 @@ After clicking on the connect button, you'll have to click on Connection via Wi-
 
 ## Connection via router
 After clicking on the connect button, you'll have to click on Connection via router. Then you need to follow the instructions that are given.
+
 ![router connect no qr code](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/router_connect_no_qr.PNG)
 
 Once you have enter the password of the router you will see a QR-code.
