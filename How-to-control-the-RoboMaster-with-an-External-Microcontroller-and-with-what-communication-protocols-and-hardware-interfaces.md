@@ -12,7 +12,7 @@ There are three communication methods between a microcontroller and a RoboMaster
 ### USB
 Communication using USB is relatively straightforward, allowing for quick, fast, and easy communication. 
 Requirements: The external microcontroller must have a type-A USB interface and support the [RNDIS](https://en.wikipedia.org/wiki/RNDIS) function.
-![Smart central controller USB port](https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/smart_central_controller__USB.png =250x250)
+![Smart central controller USB port](https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/smart_central_controller__USB.png | width=250)
 
 
 HowTo:
