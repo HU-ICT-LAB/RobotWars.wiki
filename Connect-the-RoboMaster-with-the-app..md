@@ -4,6 +4,7 @@ Issues: [#6](../issues/6)
 Naturaly in order to connect to the app, you need to download the app.
 
 Google Play: https://play.google.com/store/apps/details?id=com.dji.robomaster&gl=NL
+
 PC (Not linux): https://www.dji.com/nl/downloads/softwares/robomaster-win
 
 After downloading the app you need to create an account or login to your account. Now click on connect to see the 2 options for connecting:
