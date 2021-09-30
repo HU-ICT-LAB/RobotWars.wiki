@@ -5,10 +5,9 @@
 
 ### Step 1
 
-Connect to the robot
+Set up the robomaster
 
-TODO
-
+TODO; [link]()
 ### Step 2
 
 Run following script;
