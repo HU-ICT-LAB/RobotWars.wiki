@@ -1,3 +1,4 @@
+Issue: [#6](../issues/6)
 # Which actions can the RoboMaster perform in terms of movement?
 ## Driving directions
 The RoboMaster has omni-wheels instead of normal wheels as stated in: [S1 Hardware Details](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details). With these wheels de RoboMaster can drive in all direction in an 360 degree radius around himself. This that the RoboMaster can drive not just Forward and backward, but also sideways or an combination where the RoboMaster goes Forward/Backward while at the same time sideways.
