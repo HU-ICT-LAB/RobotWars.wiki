@@ -1,5 +1,5 @@
 # Introduction: The problem
-![S1-EP lineup](https://i.ibb.co/VVD8KCk/Robomaster-S1-EP-lineup.png)
+![S1-EP lineup](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/Robomaster-S1-EP-lineup.png)
 
 In june 2019 DJI released the RoboMaster S1, aimed at introducing robotics to young children,  
 the programming freedom is limited to the accompanied app which supports scratch-blocks and a limited version of Python.
