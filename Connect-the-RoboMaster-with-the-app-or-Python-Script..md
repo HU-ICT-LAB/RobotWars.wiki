@@ -25,12 +25,12 @@ After clicking on the connect button, you'll have to click on Connection via rou
 Once you have enter the password of the router you will see a QR-code.
 ![Router connect with qr code](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/router_connect_qr.PNG)
 
-# Connect Robomaster to python code
+# Connect RoboMaster to python code
 
-You can, just like the app, connect the Robomaster to a python IDE with the 2 methods: Wi-Fi and router connection. 
+You can, just like the app, connect the RoboMaster to a python IDE with the 2 methods: Wi-Fi and router connection. 
 
 ## Connect via Wi-Fi with python IDE
-For the Wi-Fi method you first need to turn on the Robomaster en switch the Robomaster to Wi-Fi mode like seen on the image under {Connection via Wi-Fi on the app}. Next u need to connect to the Wi-Fi network of the Robomaster. After your connect to the Robomaster Wi-Fi network run this code:
+For the Wi-Fi method you first need to turn on the RoboMaster en switch the RoboMaster to Wi-Fi mode like seen on the image under {Connection via Wi-Fi on the app}. Next u need to connect to the Wi-Fi network of the RoboMaster. After your connect to the RoboMaster Wi-Fi network run this code:
 ```python
 # -*- encoding: utf-8 -*-
 # Test environment: Python 3.6
@@ -87,4 +87,31 @@ def main():
 
 if __name__ == '__main__':
         main()
+```
+TODO: fill in command things to make the RoboMaster perform actions ----------------------------------------------------------------------
+
+## Connection via router with the Python IDE
+The first step to make the RoboMaster perform action via the Python IDE is to connect the RoboMaster to the same network as your computer. You need a QR-code to connect the RoboMaster to the network. This can be done with the app like stated in {Connection via router on the app}. To create the needed QR-code without the app, you can run the script under this paragraph. Switch the RoboMaster on network mode, press the red button next to the switch and scan the QR-code.
+```python
+if __name__ == '__main__':
+
+    helper = conn.ConnectionHelper()
+    info = helper.build_qrcode_string(ssid="RobotWars", password="39971388")
+    myqr.run(words=info)
+    time.sleep(1)
+    img = Image.open(QRCODE_NAME)
+    img.show()
+    if helper.wait_for_connection():
+        print("Connected!")
+    else:
+        print("Connect failed!")
+```
+> source: https://robomaster-dev.readthedocs.io/en/latest/python_sdk/connection.html
+
+The RoboMaster should be connect with the network now. Now to make the RoboMaster perform actions, you a few code lines to connect the RoboMaster to the IDE. These lines are:
+```python
+from robomaster import robot
+
+ep_robot = robot.Robot()
+ep_robot.initialize(conn_type="sta") #, sn="insert sn code of the robot") to connect to a certain robot
 ```
