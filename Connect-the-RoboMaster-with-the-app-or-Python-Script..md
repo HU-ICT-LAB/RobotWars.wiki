@@ -12,12 +12,12 @@ After downloading the app you need to create an account or login to your account
 > 2. Connection via router
 
 
-## Connection via Wi-Fi on the app
+## Connection via Wi-Fi on the app <a name="wifi_connect_app"></a>
 After clicking on the connect button, you'll have to click on Connection via Wi-Fi. Then you need to follow the instructions that are given.
 
 ![wifi connect](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/wifi_connect.PNG)
 
-## Connection via router on the app
+## Connection via router on the app <a name="router_connect_app"></a>
 After clicking on the connect button, you'll have to click on Connection via router. Then you need to follow the instructions that are given.
 
 ![router connect no qr code](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/router_connect_no_qr.PNG)
@@ -91,7 +91,7 @@ if __name__ == '__main__':
 TODO: fill in command things to make the RoboMaster perform actions ----------------------------------------------------------------------
 
 ## Connection via router with the Python IDE
-The first step to make the RoboMaster perform action via the Python IDE is to connect the RoboMaster to the same network as your computer. You need a QR-code to connect the RoboMaster to the network. This can be done with the app like stated in {Connection via router on the app}. To create the needed QR-code without the app, you can run the script under this paragraph. Switch the RoboMaster on network mode, press the red button next to the switch and scan the QR-code.
+The first step to make the RoboMaster perform action via the Python IDE is to connect the RoboMaster to the same network as your computer. You need a QR-code to connect the RoboMaster to the network. This can be done with the app like stated in [Connection via router on the app](#router_connect_app). To create the needed QR-code without the app, you can run the script under this paragraph. Switch the RoboMaster on network mode, press the red button next to the switch and scan the QR-code.
 ```python
 if __name__ == '__main__':
 
