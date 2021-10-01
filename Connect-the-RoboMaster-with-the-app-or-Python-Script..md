@@ -29,7 +29,7 @@ Once you have enter the password of the router you will see a QR-code.
 
 You can, just like the app, connect the RoboMaster to a python IDE with the 2 methods: Wi-Fi and router connection. 
 
-## Connect via Wi-Fi with python IDE
+## Connect via Wi-Fi with python IDE for plaintext SDK
 For the Wi-Fi method you first need to turn on the RoboMaster en switch the RoboMaster to Wi-Fi mode like seen on the image under [Connection via Wi-Fi on the app](#wifi_connect_app). Next u need to connect to the Wi-Fi network of the RoboMaster. After your connect to the RoboMaster Wi-Fi network run this code:
 
 ```python
@@ -89,7 +89,7 @@ def main():
 if __name__ == '__main__':
         main()
 ```
-TODO: fill in command things to make the RoboMaster perform actions ----------------------------------------------------------------------
+After you have have made the connection like this, you need to enter the line 'command' in the terminal to enter plaintext mode. When in this mode you can enter plaintext command to make the RoboMaster perform actions. These commands are documented [here](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/protocol_api.html)
 
 ## Connection via router with the Python IDE
 The first step to make the RoboMaster perform action via the Python IDE is to connect the RoboMaster to the same network as your computer. You need a QR-code to connect the RoboMaster to the network. This can be done with the app like stated in [Connection via router on the app](#router_connect_app). To create the needed QR-code without the app, you can run the script under this paragraph. Switch the RoboMaster on network mode, press the red button next to the switch and scan the QR-code.
