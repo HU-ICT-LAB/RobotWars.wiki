@@ -89,7 +89,7 @@ def main():
 if __name__ == '__main__':
         main()
 ```
-After you have have made the connection like this, you need to enter the line 'command' in the terminal to enter plaintext mode. When in this mode you can enter plaintext command to make the RoboMaster perform actions. These commands are documented [here](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/protocol_api.html)
+After you have have made the connection like this, you need to enter the line 'command' in the terminal to enter plaintext mode. When in this mode you can enter plaintext command to make the RoboMaster perform actions. These commands are documented [here](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/protocol_api.html).
 
 ## Connection via router with the Python IDE
 The first step to make the RoboMaster perform action via the Python IDE is to connect the RoboMaster to the same network as your computer. You need a QR-code to connect the RoboMaster to the network. This can be done with the app like stated in [Connection via router on the app](#router_connect_app). To create the needed QR-code without the app, you can run the script under this paragraph. Switch the RoboMaster on network mode, press the red button next to the switch and scan the QR-code.
@@ -115,4 +115,13 @@ from robomaster import robot
 
 ep_robot = robot.Robot()
 ep_robot.initialize(conn_type="sta") #, sn="insert sn code of the robot") to connect to a certain robot
+
+# enter code to make the RoboMaster perform action HERE!
+# Example(RoboMaster drives 0.5m forward):
+# ep_chassis = ep_robot.chassis
+# ep_chassis.move(x=0.5, y=0, z=0, xy_speed=1)
+
+ep_robot.close() # closes the connect toy stop the program after the RoboMaster has performed the action note in the code
 ```
+For more info over code to perform actions, click [here ](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#robomaster-action) (half chinees)
+or [here](https://robomaster-dev.readthedocs.io/en/latest/python/apis.html) (incomplete but can stil be usefull).
