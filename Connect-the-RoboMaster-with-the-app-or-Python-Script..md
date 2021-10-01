@@ -125,4 +125,6 @@ ep_robot.close() # closes the connect toy stop the program after the RoboMaster 
 ```
 For more info over code to perform actions, click 
 > [here](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#robomaster-action) (half chinees) or
-> [here](https://robomaster-dev.readthedocs.io/en/latest/python/apis.html) (incomplete but can stil be usefull).
+> 
+***
+[here](https://robomaster-dev.readthedocs.io/en/latest/python/apis.html) (incomplete but can stil be usefull).
