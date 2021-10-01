@@ -1,4 +1,4 @@
-Issues: [#6](../issues/6)
+Issues: [#6](../issues/6)   ### TODO: add issue for connecting via python
 # Connecting with the app
 
 Naturaly in order to connect to the app, you need to download the app.
