@@ -26,7 +26,8 @@ app = Flask(__name__)
 def hello_world():
     return "Hello, World!"
 ```
+This function can now be called from anywhere in the local network with [server_ip]/hello_world and it will return the text "Hello, World!".
 
-This function can now be called from anywhere in the local network with [server_ip]/hello_world. So let's say we have an app running on a mobile device that is connected to the local network. From the app we can send a request by clicking a button to the server and the server will make the RoboMaster move forward.
+So let's say we have an app running on a mobile device that is connected to the local network. From the app we can send a request to the server and the server will make the RoboMaster move forward.
 
 ![](https://i.ibb.co/17cmQNv/network-steps.png) 
