@@ -76,7 +76,7 @@ HowTo
 Download the `Test UART Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
 
-# Control using Raspberry PI using USB
+# Control using Raspberry PI via USB connection
 This section contains a step by step process on connecting a Raspberry PI to a RoboMaster S1 using USB. Other methods can also be used by simply following the steps outlined in the "Hardware Interfaces" section.
 
 Components:
