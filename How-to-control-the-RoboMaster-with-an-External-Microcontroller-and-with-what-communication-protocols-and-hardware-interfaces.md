@@ -1,68 +1,73 @@
 **Issues:** [#9](../issues/9) [#17](../issues/17)
 
-# How to control the RoboMaster with an External Microcontroller and with what communication protocols and hardware interfaces
 This page contains info on and a HowTo on controlling and communicating with the RoboMatser S1 using a microcontroller
 
-## Sections
-* Hardware Interfaces
-* Control using Raspberry PI
-* Test Script
+# Sections
 
-## Hardware Interfaces
+* [Hardware Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#hardware-interfaces)
+* [Control Using Raspberry PI](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#control-using-raspberry-pi)
+* [Test Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#test-scripts)
+
+# Hardware Interfaces
 There are three methods of communication between a microcontroller and a RoboMaster: 
-### USB
+## USB
 Communication using USB is relatively straightforward, allowing for quick, fast, and easy communication. 
 Requirements: The external microcontroller must have a type-A USB interface and support the [RNDIS](https://en.wikipedia.org/wiki/RNDIS) function.
 
 <img src="https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/smart_central_controller__USB.png" width="250" height="250">
 
+
 HowTo:
-1. Turn on the S1 
-2. Connect the microcontroller to the smart central control of the S1 via the USB input shown above.
-3. Use the plaintext SDK to directly control the RoboMaster.
 
-Download the 'Test Connection Script' found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing SDK commands. 
+> 1. Turn on the S1 
+> 2. Connect the microcontroller to the smart central control of the S1 via the USB input shown above.
+> 3. Use the plaintext SDK to directly control the RoboMaster.
 
-### WiFi
+Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing SDK commands. 
+
+
+
+## WiFi
 Communication using WiFi allows for wireless control of the S1, with the added benefit of not requiring an external power supply to power the PI as it's not mounted on the RoboMaster. 
-
 
 There are two WiFi connection modes, namely direct connection mode and router mode.
 
 **Direct connection mode**
+
 The external controller will connect directly to the S1's hotspot
 
 Requirements: The external microcontroller must have a WiFi function. (For example, the [Raspberry PI zero W](https://nl.wikipedia.org/wiki/Raspberry_Pi#Raspberry_Pi_Zero_W)
 
 HowTo:
-1. Turn on the S1 and set the connection mode switch of the smart central control to "direct connection mode"
-2. Turn on the wireless network of the microcontroller and then scan and connect to the S1 hotspot
-3. Use the plaintext SDK to directly control the RoboMaster.
+> 1. Turn on the S1 and set the connection mode switch of the smart central control to "direct connection mode"
+> 2. Turn on the wireless network of the microcontroller and then scan and connect to the S1 hotspot
+> 3. Use the plaintext SDK to directly control the RoboMaster.
 
-Download the 'Test Connection Script' found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
+Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
 
 **Router connection mode**
+
 The external controller will connect to the S1 using a shared LAN connection
 
 Requirements: The external microcontroller must have a WiFi function or wired network function.
 
 HowTo:
-1. Turn on the S1 and set the connection mode switch of the smart central control to "router mode"
-2. Connect the S1 to the router by scanning the QR code in the official app.
-3. Connect the microcontroller to the same router via WiFi or a wired connection.
-4. Obtain the S1's IP address using either the official app (connect the robot -> 'Settings' -> 'Connection'), or using the 'Monitor Robot Address Broadcasting Script' found in the "Test Scripts" section of this page.
-3. Use the plaintext SDK to directly control the RoboMaster.
+> 1. Turn on the S1 and set the connection mode switch of the smart central control to "router mode"
+> 2. Connect the S1 to the router by scanning the QR code in the official app.
+> 3. Connect the microcontroller to the same router via WiFi or a wired connection.
+> 4. Obtain the S1's IP address using either the official app (connect the robot -> 'Settings' -> 'Connection'), or using the 'Monitor Robot Address Broadcasting Script' found in the "Test Scripts" section of this page.
+> 3. Use the plaintext SDK to directly control the RoboMaster.
 
-Download the 'Test Connection Script' found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
+Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
 
 
-### UART
+## UART
 
-## Control using Raspberry PI
+# Control using Raspberry PI
 
-## Test scripts
+# Test scripts
 
-### Monitor Robot Address Broadcasting script
+## Monitor Robot Address Broadcasting script
 ```
 # -*- encoding: utf-8 -*-
 import socket
@@ -80,7 +85,7 @@ print(ip_str)
 ```
 
 
-### Test Connection Script
+## Test Connection Script
 ```
 # -*- encoding: utf-8 -*-
 # Test environment: Python 3.6
