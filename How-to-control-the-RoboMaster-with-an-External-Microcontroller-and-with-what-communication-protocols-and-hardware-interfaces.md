@@ -56,18 +56,31 @@ HowTo:
 > 2. Connect the S1 to the router by scanning the QR code in the official app.
 > 3. Connect the microcontroller to the same router via WiFi or a wired connection.
 > 4. Obtain the S1's IP address using either the official app (connect the robot -> 'Settings' -> 'Connection'), or using the 'Monitor Robot Address Broadcasting Script' found in the "Test Scripts" section of this page.
-> 3. Use the plaintext SDK to directly control the RoboMaster.
+> 5. Use the plaintext SDK to directly control the RoboMaster.
 
 Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
 
 
 ## UART
+Communication using UART allows for a microcontroller to control the S1 using the UART port of the S1 motion controller.
+
+Requirements: The external microcontroller must have a UART interface or a serial-to-USB function
+
+<img src="https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/Arduino_Connection__Uart.png" width="400" height="250">
+
+
+HowTo
+> 1. Turn on the S1 
+> 2. Connect the TX/RX and GND terminals of the UART module of the microcontroller to the RX/TX and GND terminals of the UART module of thee S1's motion controller as shown above
+> 3. Use the plaintext SDK to directly control the RoboMaster.
+
+
 
 # Control using Raspberry PI
 
 # Test scripts
 
-## Monitor Robot Address Broadcasting script
+### Monitor Robot Address Broadcasting script
 ```
 # -*- encoding: utf-8 -*-
 import socket
@@ -85,7 +98,7 @@ print(ip_str)
 ```
 
 
-## Test Connection Script
+### Test Connection Script
 ```
 # -*- encoding: utf-8 -*-
 # Test environment: Python 3.6
