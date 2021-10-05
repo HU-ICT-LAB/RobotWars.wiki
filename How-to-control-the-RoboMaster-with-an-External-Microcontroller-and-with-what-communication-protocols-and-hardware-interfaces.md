@@ -1,6 +1,6 @@
 **Issues:** [#9](../issues/9) [#17](../issues/17)
 
-This page contains info on and a HowTo on controlling and communicating with the RoboMatser S1 using a microcontroller
+This page contains info and a HowTo on controlling and communicating with the RoboMatser S1 using a microcontroller.
 
 # Sections
 
@@ -21,9 +21,9 @@ HowTo:
 
 > 1. Turn on the S1 
 > 2. Connect the microcontroller to the smart central control of the S1 via the USB input shown above.
-> 3. Use the plaintext SDK to directly control the RoboMaster.
+> 3. Use the plaintext SDK to control the RoboMaster directly.
 
-Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
+Download the `Test USB/WiFi Connection Script` found in this page's "Test Script" section and uncomment the IP address corresponding to the USB connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
 
 
@@ -34,16 +34,16 @@ There are two WiFi connection modes, namely direct connection mode and router mo
 
 **Direct connection mode**
 
-The external controller will connect directly to the S1's hotspot
+The external controller will connect directly to the S1's hotspot.
 
 Requirements: The external microcontroller must have a WiFi function. (For example, the [Raspberry PI zero W](https://nl.wikipedia.org/wiki/Raspberry_Pi#Raspberry_Pi_Zero_W)
 
 HowTo:
 > 1. Turn on the S1 and set the connection mode switch of the smart central control to "direct connection mode"
 > 2. Turn on the wireless network of the microcontroller and then scan and connect to the S1 hotspot
-> 3. Use the plaintext SDK to directly control the RoboMaster.
+> 3. Use the plaintext SDK to control the RoboMaster directly.
 
-Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
+Download the `Test USB/WiFi Connection Script` found in this page's "Test Script" section and uncomment the IP address corresponding to the direct connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
 **Router connection mode**
 
@@ -55,9 +55,9 @@ HowTo:
 > 1. Turn on the S1 and set the connection mode switch of the smart central control to "router mode"
 > 2. Connect the S1 to the router by scanning the QR code in the official app.
 > 3. Connect the microcontroller to the same router via WiFi or a wired connection.
-> 4. Obtain the S1's IP address using either the official app (connect the robot -> 'Settings' -> 'Connection'), or using the 'Monitor Robot Address Broadcasting Script' found in the "Test Scripts" section of this page.
+> 4. Obtain the S1's IP address using either the official app (connect the robot -> 'Settings' -> 'Connection') or using the 'Monitor Robot Address Broadcasting Script' found in the "Test Scripts" section of this page.
 
-Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the router connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
+Download the `Test USB/WiFi Connection Script` found in this page's "Test Script" section and uncomment the IP address corresponding to the router connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
 
 ## UART
@@ -73,14 +73,14 @@ HowTo
 > 2. Connect the TX/RX and GND terminals of the UART module of the microcontroller to the RX/TX and GND terminals of the UART module of thee S1's motion controller as shown above
 > 3. Determine which port the S1 is connected to
 
-Download the `Test UART Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
+Download the `Test UART Connection Script` found in this page's "Test Script" section and uncomment the IP address corresponding to the USB connection method. Run the script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
 
 # Control using Raspberry PI via USB connection
-This section contains a step by step process on connecting a Raspberry PI to a RoboMaster S1 using USB. Other methods can also be used by simply following the steps outlined in the "Hardware Interfaces" section.
+This section contains a step by step process on connecting a Raspberry PI to a RoboMaster S1 using USB. Other methods can also be used by following the steps outlined in the "Hardware Interfaces" section.
 
 Components:
-> * 1X Raspberry PI (version doesn't matter as long as a USB can be connected)
+> * 1X Raspberry PI (version does not matter as long as a USB can be connected)
 > * 1X Raspberry PI power cable (Or another method of powering the RPI)
 > * 1X Micro-SD card for Raspberry PI OS
 > * 1X Type-A USB-cable
@@ -92,8 +92,8 @@ steps:
 3. Connect the raspberry PI to a monitor using the HDMI interface (Or use a headless connection, as long as the RPI can be accessed)
 4. Start the S1 
 5. Connect the microcontroller to the smart central control of the S1 via the [USB input](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#usb)
-6. Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. 
-7. Finally, simply run the test script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
+6. Download the `Test USB/WiFi Connection Script` found in this page's "Test Script" section and uncomment the IP address corresponding to the USB connection method. 
+7. Finally, run the test script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
 It's that simple
 
