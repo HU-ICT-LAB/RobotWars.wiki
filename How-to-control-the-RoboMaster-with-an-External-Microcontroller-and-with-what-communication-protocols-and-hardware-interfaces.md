@@ -23,7 +23,7 @@ HowTo:
 > 2. Connect the microcontroller to the smart central control of the S1 via the USB input shown above.
 > 3. Use the plaintext SDK to directly control the RoboMaster.
 
-Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing SDK commands. 
+Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing SDK commands. 
 
 
 
@@ -43,7 +43,7 @@ HowTo:
 > 2. Turn on the wireless network of the microcontroller and then scan and connect to the S1 hotspot
 > 3. Use the plaintext SDK to directly control the RoboMaster.
 
-Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
+Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
 
 **Router connection mode**
 
@@ -58,7 +58,7 @@ HowTo:
 > 4. Obtain the S1's IP address using either the official app (connect the robot -> 'Settings' -> 'Connection'), or using the 'Monitor Robot Address Broadcasting Script' found in the "Test Scripts" section of this page.
 > 5. Use the plaintext SDK to directly control the RoboMaster.
 
-Download the `Test Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
+Download the `Test USB/WiFi Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the direct connection method. Run the script to start executing SDK commands. 
 
 
 ## UART
@@ -72,8 +72,10 @@ Requirements: The external microcontroller must have a UART interface or a seria
 HowTo
 > 1. Turn on the S1 
 > 2. Connect the TX/RX and GND terminals of the UART module of the microcontroller to the RX/TX and GND terminals of the UART module of thee S1's motion controller as shown above
-> 3. Use the plaintext SDK to directly control the RoboMaster.
+> 3. Determine which port the S1 is connected to
+> 4. Use the plaintext SDK to directly control the RoboMaster.
 
+Download the `Test UART Connection Script` found in the "Test Script" section of this page and uncomment the IP address corresponding to the USB connection method. Run the script to start executing SDK commands. 
 
 
 # Control using Raspberry PI
@@ -100,7 +102,7 @@ print(ip_str)
 ```
 
 
-### Test Connection Script
+### Test USB/WiFi Connection Script
 ```
 # -*- encoding: utf-8 -*-
 # Test environment: Python 3.6
@@ -161,3 +163,44 @@ if __name__ == '__main__':
         main()
 ```
 
+### Test UART Connection Script
+```
+# -*- encoding: utf-8 -*-
+# Test environment: Python 3.6
+import serial
+
+ser = serial.Serial()
+
+# Set the baud rate to 115200, 8 data bits, 1 stop bit, no parity bit, and set the timeout period to 0.2 seconds for the serial port.
+
+ser.port = 'COM3' #Change to port S1 is connected to
+ser.baudrate = 115200
+ser.bytesize = serial.EIGHTBITS
+ser.stopbits = serial.STOPBITS_ONE
+ser.parity = serial.PARITY_NONE
+ser.timeout = 0.2
+
+# Open the serial port.
+ser.open()
+
+while True:
+
+        # Wait for the user to enter control commands.
+        msg = input(">>> please input SDK cmd: ")
+
+        # When the user enters Q or q, exit the current program.
+        if msg.upper() == 'Q':
+                break
+
+        # Add the ending character.
+        msg += ';'
+
+        ser.write(msg.encode('utf-8'))
+
+        recv = ser.readall()
+
+        print(recv.decode('utf-8'))
+
+# Close the serial port.
+ser.close()
+```
