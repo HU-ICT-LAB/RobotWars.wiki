@@ -77,6 +77,8 @@ HowTo
 
 
 # Control using Raspberry PI
+**TODO: SCHRIJF TEST VOORBEELD CONNECTIE MET RASPBERRY PI**
+
 
 # Test scripts
 
