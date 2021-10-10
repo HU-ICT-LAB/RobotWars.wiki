@@ -16,7 +16,7 @@
 <details>
 <summary>sprint 2</summary>
 <br>
-
+* [Userstory #4](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-connect-multiple-RoboMasters-to-a-single-point-and-what-will-be-the-requirements%3F)
 * [Userstory #6](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.)
 * [Userstory #7](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.)
 * [Userstory #9](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces)
