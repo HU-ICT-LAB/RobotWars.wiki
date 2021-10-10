@@ -1,4 +1,4 @@
-Issues: [#8](../issues/8), [#31](../issues/7)
+Issues: [#8](../issues/8), [#31](../issues/31)
 
 # Robot basic Vision Functionalities
 
