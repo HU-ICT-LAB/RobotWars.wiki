@@ -9,7 +9,7 @@
 <summary>sprint 1</summary>
 <br>
 
-* [How to use github for this project](https://github.com/HU-ICT-LAB/RobotWars/wiki/Learning-how-to-use-Github)
+* [Userstory #19](https://github.com/HU-ICT-LAB/RobotWars/wiki/Learning-how-to-use-Github)
 
 </details>
 
@@ -17,7 +17,12 @@
 <summary>sprint 2</summary>
 <br>
 
-* [todo]()
+* [Userstory #6](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.)
+* [Userstory #7](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.)
+* [Userstory #9](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces)
+* [Userstory #12](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements)
+* [Userstory #17](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces)
+* [Userstory #37](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements)
 
 </details>
 
