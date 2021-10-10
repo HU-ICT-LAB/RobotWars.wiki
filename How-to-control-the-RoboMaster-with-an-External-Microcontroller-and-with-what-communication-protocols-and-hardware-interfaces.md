@@ -4,9 +4,9 @@ This page contains info and a HowTo on controlling and communicating with the Ro
 
 # Sections
 
-* [Hardware Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#hardware-interfaces)
-* [Control Using Raspberry PI](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#control-using-raspberry-pi)
-* [Test Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#test-scripts)
+* [Hardware Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/hardware-interfaces)
+* [Control Using Raspberry PI](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/control-using-raspberry-pi)
+* [Test Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/test-scripts)
 
 # Hardware Interfaces
 There are three methods of communication between a microcontroller and a RoboMaster: 
