@@ -82,9 +82,10 @@ The following example code can be run after you connected to a network to which 
 well with the proper specifications.
 
 
-## Markers
+## Vision Markers
 The RoboMaster company also includes Vision Markers in there product line. Since these markers were made for the robots, there naturally is 
 a built-in model for recognision. This model is just like the Robot detection described previously. The exmaple code for this is noted down below and can be run if the robot is connect to a router like described [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.#connection-via-router-with-the-python-ide).
+
 [Source](https://github.com/dji-sdk/RoboMaster-SDK/blob/master/examples/05_vision/01_marker.py)
 ```python
 import cv2
