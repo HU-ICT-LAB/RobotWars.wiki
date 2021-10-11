@@ -28,7 +28,8 @@ governments and managers.
 ## All stakeholders at a glance
 In order to get a clear overview of stakeholders, all stakeholders must first be identified. Together with
 the input of the project group, a list of stakeholders was created.
-This list can be found in the full stakeholders analysis file behind this link: `_**invert link here richard**_`
+This list can be found in the full stakeholders analysis file behind this [link](https://drive.google.com/file/d/1EFDjW4xBOQR9fqi-BrCrlzK7sSoomWz9/view?usp=sharing)
+
 
 ## Zooming in on the potential student.
 After a written interview with one of the stakeholders, (see "Figure A: Overview
