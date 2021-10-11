@@ -75,12 +75,6 @@ if __name__ == '__main__':
     ep_camera.stop_video_stream()
     ep_robot.close()
 ```
-## Robot detection
-The robot has a built-in model for recognising other robots, this was included in the SDK vision module. \
-It works as a object detection machine learning algorithm, drawing a bounding box over detected robot instances. \
-The following example code can be run after you connected to a network to which the robot is connected as
-well with the proper specifications.
-
 
 ## Vision Markers
 The RoboMaster company also includes Vision Markers in there product line. Since these markers were made for the robots, there naturally is 
