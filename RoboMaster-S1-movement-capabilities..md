@@ -7,7 +7,30 @@ The RoboMaster has omni-wheels instead of normal wheels as stated in: [S1 Hardwa
 The RoboMaster Blaster can turn around 540 degrees or 270 degrees in both directions when facing forward. With this the RoboMaster can aim in all directions without moving its chassis. Besides the ability to turn left or richt, the RoboMasters Blaster also has the ability to move up and down. When facing forward, the Blaster can move 24 degrees down and 41 degrees up.
 
 # Code to perform the movement actions
-There are already lots of examples for the code necessary to make the RoboMaster perform these actions. The links for Driving are:
+The code that you can see here first moves the RoboMaster 1 meter foreword, second it moves 1 meter to the right, third it turns 90 degrees and last. It returns to its starting position in one go instead of steps and recenters the gimbal if necessary.
+```python
+from robomaster import robot
+from time import sleep
+
+if __name__ == '__main__':
+    ep_robot = robot.Robot()
+    ep_robot.initialize(conn_type="sta", sn="159CGAC0050QS0")
+    ep_chassis = ep_robot.chassis
+    ep_gimbal = ep_robot.gimbal
+    ep_blaster = ep_robot.blaster
+
+    sleep(3)
+    ep_chassis.move(x=1, y=0, z=0, xy_speed=1).wait_for_completed()
+    ep_chassis.move(x=0, y=1, z=0, xy_speed=1).wait_for_completed()
+    ep_chassis.move(x=0, y=0, z=90, xy_speed=1).wait_for_completed()
+    ep_chassis.move(x=1, y=-1, z=-90, xy_speed=1).wait_for_completed()
+    ep_gimbal.recenter().wait_for_completed()
+
+    ep_robot.close()
+```
+
+
+For other example codes to make the Robomaster Drive made by DJI. See the links below:
 > [Official Chassis Action](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#robomaster-chassis) (half chinese) or
 > [Github Chassis Code examples](https://github.com/dji-sdk/RoboMaster-SDK/tree/master/examples/02_chassis)
 
