@@ -61,3 +61,6 @@
 ## Robot Hardware
 * [RoboMaster hardware interface](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview)
 * [RoboMaster hardware details](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details)
+
+## Robot Capabilities
+* [Hardware capabilties](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-S1-movement-capabilities.)
