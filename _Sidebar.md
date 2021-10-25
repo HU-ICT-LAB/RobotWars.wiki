@@ -43,14 +43,21 @@
 * [WebApp](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend)
 
 ## Connectivity and server
-
+* [Connect to the RoboMaster via the app and via python](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.)
+* [Connect and control via an external microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces)
 * [Connect multiple RoboMasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-connect-multiple-RoboMasters-to-a-single-point-and-what-will-be-the-requirements%3F)
 * [Server and its requirements](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements)
 
 ## Coding information
-
 * [Robotmaster API](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-API)
+* [RoboMasterPy Framework](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMasterPy-Framework-SDK)
+* [Tracking with OpenCV](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV)
+* [RoboMaster vision functionality](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Basic-Vision-Functionalities)
 
-## Hardware information
+## Robot modifications
+* [Enabling the RoboMaster's api](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1)
+* [Powering the Raspberry Pi](https://github.com/HU-ICT-LAB/RobotWars/wiki/Powering-a-Raspberry-PI-using-a-mobile-power-source)
 
-* [Hardware documentation]()
+## Robot Hardware
+* [RoboMaster hardware interface](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview)
+* [RoboMaster hardware details](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details)
