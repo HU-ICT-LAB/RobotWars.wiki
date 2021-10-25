@@ -1,21 +1,19 @@
 # Reading Camera Input from RoboMaster S1
 
-*RoboMaster S1 must have the hack applied for this to work.*
+*RoboMaster S1 must have the hack applied for this to work, and you must be connected to the robot on the same network for the code to work.*
 
-
-### Step 1
-
-Set up the robomaster
-
-TODO; [link](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app.)
-### Step 2
-
-Run following script;
+Use the following script while the aforementioned requirements are met;
+(Please note that you will need to install the imported modules mentioned in the script below)
 
 ```python
+import cv2
+import robomaster
+from robomaster import robot
+from robomaster import vision
+
 if __name__ == '__main__':
     ep_robot = robot.Robot()
-    ep_robot.initialize(conn_type="sta", sn="159CGAC0050QS0")
+    ep_robot.initialize(conn_type="sta", sn="159CGAC0050QS0")  # You can find the Serial Number on top of the robot on a info card.
 
     ep_camera = ep_robot.camera
 
