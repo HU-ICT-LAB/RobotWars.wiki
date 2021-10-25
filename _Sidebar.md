@@ -31,6 +31,14 @@
 
 </details>
 
+<details>
+<summary>sprint 3</summary>
+<br>
+
+* [Userstory #25](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV)
+
+</details>
+
 ## Frontend
 
 
