@@ -40,7 +40,7 @@
 </details>
 
 ## Frontend
-
+* [WebApp](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend)
 
 ## Connectivity and server
 
