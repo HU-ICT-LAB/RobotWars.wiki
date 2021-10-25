@@ -27,8 +27,6 @@ The wheels consist of multiple small parts that together form the wheel. Two sid
 The gimbal mounted S1 blaster is used to shoot opposing robots and other targets during runtime and can fire using either physical gelball-ammo infrared lights.
 
 
-![test](https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/Arduino_Connection__Uart2.png) 
-
 ### Infrared Blaster
 
 ### Gel Blaster 
