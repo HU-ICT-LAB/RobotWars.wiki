@@ -49,7 +49,7 @@
 * [Server and its requirements](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements)
 
 ## Coding information
-* [Robotmaster API](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-API)
+* [Robotmaster API](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1)
 * [RoboMasterPy Framework](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMasterPy-Framework-SDK)
 * [Tracking with OpenCV](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV)
 * [RoboMaster vision functionality](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Basic-Vision-Functionalities)
