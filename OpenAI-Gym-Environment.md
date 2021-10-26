@@ -9,7 +9,7 @@ how to exactly apply reinforcement learning in this environment.
 
 It does, however, have standard rules about what variables are returned from the environment during training (coming from
 `step()`). These are (cited from
-the [OpenAI Gym Page](https://gym.openai.com/docs/#environments));
+the [OpenAI Gym Docs Page](https://gym.openai.com/docs/#environments));
 
 
 
@@ -19,4 +19,33 @@ angles and joint velocities of a robot, or the board state in a board game.
 - done (boolean): whether it’s time to reset the environment again. Most (but not all) tasks are divided up into well-defined episodes, and done being True indicates the episode has terminated. (For example, perhaps the pole tipped too far, or you lost your last life.)
 - info (dict): diagnostic information useful for debugging. It can sometimes be useful for learning (for example, it might contain the raw probabilities behind the environment’s last state change). However, official evaluations of your agent are not allowed to use this for learning.
 
-TODO: Voorbeeld code (doe ik later vandaag)
+# OpenAI Gym Example: `CartPole-v0`
+
+To demonstrate how OpenAI Gym Works we can set up a relatively simple randompolicy agent from the [OpenAI Gym Docs Page](https://gym.openai.com/docs/#environments).
+
+First off, install OpenAI Gym as follows by running the following command in your terminal;
+
+```pip install gym```
+
+Once that is done, you can run the following code;
+
+```python
+import gym
+env = gym.make('CartPole-v0')
+for i_episode in range(100):
+    observation = env.reset()
+    for t in range(100):
+        env.render()
+        print(observation)
+        action = env.action_space.sample()
+        observation, reward, done, info = env.step(action)
+        if done:
+            print("Episode finished after {} timesteps".format(t+1))
+            break
+env.close()
+```
+
+This should start up the simulation where a randompolicy agent (an agent which unconditionally takes a random action) tries to
+hold the pole upwards as long as possible. The episode terminates when the pole deviates more than 15 degrees from the top or
+100 timesteps have passed. During the episode sequence various variables are produced from the `env.step()` method, which takes
+an action that the agent should take in this context.
