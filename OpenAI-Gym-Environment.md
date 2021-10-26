@@ -7,7 +7,8 @@ OpenAI Gym does, however, not have the base capacity to adjust said policies on 
 varies too much on a case by case basis to have a consistent method for doing this. As such we will need to look further into
 how to exactly apply reinforcement learning in this environment.
 
-It does, however, have standard rules about what variables are returned from the environment during training. These are (cited from
+It does, however, have standard rules about what variables are returned from the environment during training (coming from
+`step()`). These are (cited from
 the [OpenAI Gym Page](https://gym.openai.com/docs/#environments));
 
 
