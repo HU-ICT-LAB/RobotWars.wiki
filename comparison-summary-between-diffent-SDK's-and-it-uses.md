@@ -14,13 +14,19 @@ We had found another python api framework made by a community member that looked
 [link to SDK](https://github.com/nanmu42/robomasterpy)
 
 ### Plaintext pros
+Easy to use, can be used in other programming languages like C, C++, Rust, Java
 
 ### Plaintext cons
+Has a few bugs, slow, socket communication only, long commands to do something
 
 ### Python api pros
+Python programming environment, Good documentation about function, Supported by community
 
 ### Python api cons
+Has no framework for multi processing 
 
 ### Community made api pros
+Has pre-made programs, frame work has nice to have features
 
 ### Community made api cons
+Maintained by only 1 person, 1 version outdated 
