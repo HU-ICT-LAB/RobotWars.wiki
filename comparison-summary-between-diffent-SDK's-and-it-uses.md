@@ -9,6 +9,18 @@ The robot can be controlled with code with different approaches. The first metho
 The second method is using the python api from the robotmaster SDK. This uses python 3.7 as interpreter. With the use of this api, we can easily use extra python libraries for machine learning and gathering data. This gives us more control over the robot on how we want to use it and python is our preferred programming language.
 [link to SDK](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/beginner.html)
 
-## Community mode api for python
+## Community made api for python
 We had found another python api framework made by a community member that looked nice at first but is not needed for this project. It claims to make a more user friendly framework but what it basically does it, that it takes the original api and slaps on some extra code to make it work faster out of the box but not necessarily easier. we only use this framework to look up some examples but not use the frame itself.
 [link to SDK](https://github.com/nanmu42/robomasterpy)
+
+### Plaintext pros
+
+### Plaintext cons
+
+### Python api pros
+
+### Python api cons
+
+### Community made api pros
+
+### Community made api cons
