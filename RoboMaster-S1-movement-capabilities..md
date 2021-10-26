@@ -28,7 +28,7 @@ if __name__ == '__main__':
 
     ep_robot.close()
 ```
-![robot driving gif](https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/robot_driving.gif)
+![robot driving gif](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/robot_driving.gif)
 
 For other example codes to make the Robomaster Drive made by DJI. See the links below:
 > [Official Chassis Action](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#robomaster-chassis) (half chinese) or
