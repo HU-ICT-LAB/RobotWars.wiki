@@ -13,7 +13,7 @@ The second method is using the python api from the robotmaster SDK. This uses py
 We had found another python api framework made by a community member that looked nice at first but is not needed for this project. It claims to make a more user friendly framework but what it basically does it, that it takes the original api and slaps on some extra code to make it work faster out of the box but not necessarily easier. we only use this framework to look up some examples but not use the frame itself.
 [link to SDK](https://github.com/nanmu42/robomasterpy)
 
-### Plaintext pros
+#### Plaintext pros
 Easy to use, can be used in other programming languages like C, C++, Rust, Java
 
 ### Plaintext cons
