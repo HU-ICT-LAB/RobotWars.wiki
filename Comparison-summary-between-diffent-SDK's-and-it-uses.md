@@ -1,4 +1,4 @@
-# introduction
+# Introduction
 On this page, we will explain the different SDK's that we found and tested and at the end a short summery about the pro's and cons
 
 ## Plaintext sdk
