@@ -1,4 +1,5 @@
-Simultaneous Localization And Mapping(SLAM) is like the name says, an algorithm to map an environment and determine its location in the environment. That can be done easily if there are no error in the localisation since localisation is done mostly by measureing wheel rotation. This is done driving around the evirement and mapping the distance to the obstacels and walls, after which this information is put together in a map. However a robot will have an error because a robot can slip or drift a bit which causes the measured postion and the actual position to defer. 
+# Research Simultaneous Localization And Mapping(SLAM)
+SLAM is like the name says, an algorithm to map an environment and determine its location in the environment. That can be done easily if there are no error in the localisation since localisation is done mostly by measureing wheel rotation. This is done driving around the evirement and mapping the distance to the obstacels and walls, after which this information is put together in a map. However a robot will have an error because a robot can slip or drift a bit which causes the measured postion and the actual position to defer. 
 
 ![error slam](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/error_slam.png)
 
