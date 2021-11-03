@@ -57,7 +57,7 @@ Just like a raspberry pi, the NVIDIA Jetson Nano Developer Kit is a single-board
 
 [J10] Stack of two USB 2.0 type A connectors supporting Host Mode only
 
-[J11] Optional button header (2x4); Includes connections for Reset/Force Recovery/Power Buttons, and Auto-power-on disable
+[J11] Optional [button header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#8-pin-button-header-j11) (2x4); Includes connections for Reset/Force Recovery/Power Buttons, and Auto-power-on disable
 
 [J12] [Button header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#12-pin-button-header-j12) (1x12); Includes connections for power LED, Reset/Force Recovery/Power Buttons, UART, and Auto-power-on disable
 
@@ -103,6 +103,23 @@ Pin | Name | Description | Power
 10 | Recovery Mode Button | Connect normally open button to pin 9 and pin 10. Hold button down while powering on the system to put it in USB Force Recovery mode | +1.8V
 11 | Ground | | 
 12 | Power Button | Connect normally open button to pin 11 and pin 12. Temporarily press button to initiate power-on if Auto-Power-On disabled (pin 5 and pin 6 connected) | +5V
+
+## 8-Pin Button Header (J11)
+This is an alternate 8-Pin (2x4) button header that can be soldered on the carrier board in location J11 and used in alternative of the main button header.
+
+<img src="https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/JetsonNano_interfaces__8-pin-button-header.png" width="175" height="500">
+
+Pin | Name | Description | Power 
+----|------|-------------|-------
+1 | Power Button | Connect normally open button to pin 1 and pin 2. Temporarily press button to initiate power-on if Auto-Power-On disabled (pin 7 and pin 8 connected) | +5V
+2 | Ground | | 
+3 | Force Recovery Button | Connect normally open button to pin 3 and pin 4. Hold button down while powering on the system to put it in USB Force Recovery mode | +1.8V
+4 | Ground | | 
+5 | Reset Button | Connect normally open button to pin 5 and pin 6. Press button to initiate system reset | +1.8V
+6 | Ground | | 
+7 | Latch Set Button | Connect pin 7 and pin 8 to disable Auto-Power-On and require power button press | +5V 
+8 | Latch Set | Connect pin 7 and pin 8 to disable Auto-Power-On and require power button press | +5V
+
 
 # Quick How-to get started
  
