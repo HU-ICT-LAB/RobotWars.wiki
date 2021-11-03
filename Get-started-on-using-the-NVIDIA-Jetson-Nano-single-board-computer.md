@@ -4,8 +4,8 @@ This page contains basic hardware and system info as well as a how-to guide on h
 
 # Sections
 * [Overview](https://github.com/HU-ICT-LAB/RobotWars/wiki/_new#overview)
-* [Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/_new#interfaces)
 * [Quick How-to get started](https://github.com/HU-ICT-LAB/RobotWars/wiki/_new#quick-how-to-get-started)
+* [Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/_new#interfaces)
 
 # Overview
 Just like a raspberry pi, the NVIDIA Jetson Nano Developer Kit is a single-board computer (SBC). This means that it's a complete computer with an operating system, memory, input/output, etc. The Jetson Nano is built with the purpose of running AI for makers, learners and developers in a low-power easy-to-use platform. It has the following specifications:
@@ -21,6 +21,8 @@ Just like a raspberry pi, the NVIDIA Jetson Nano Developer Kit is a single-board
   <dd>16 GB eMMC 5.1</dd>
 </dl>
 
+# Quick How-to get started
+The official ["Get-started Jetson Nano 2GB" tutorial](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#intro) on the NVIDIA developer website is quite extensive. Follow the tutorial on their website in order to boot up the Jetson Nano for the first time.
 
 # Interfaces
 
@@ -132,5 +134,3 @@ Pin | Description
 3 | Tachometer
 4 | PWM (Pulse Width Modulation)
 
-# Quick How-to get started
- 
