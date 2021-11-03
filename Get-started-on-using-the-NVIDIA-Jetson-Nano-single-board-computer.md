@@ -49,7 +49,7 @@ Just like a raspberry pi, the NVIDIA Jetson Nano Developer Kit is a single-board
 
 [J6] [40-pin header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#40-pin-header-j6) : Includes power pins ( +5V/+3.3V) and interface signal pins for I2C (2x), UART, SPI (2x), I2S, and GPIOs
 
-[J7] 4-pin fan control header . Pulse Width Modulation (PWM) output and tachometer input are supported
+[J7] [4-pin fan control header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#4-pin-fan-header-j7). Pulse Width Modulation (PWM) output and tachometer input are supported
 
 [J8] Optional coin-cell socket
 
@@ -107,7 +107,7 @@ Pin | Name | Description | Power
 ## 8-Pin Button Header (J11)
 This is an alternate 8-Pin (2x4) button header that can be soldered on the carrier board in location J11 and used in alternative of the main button header.
 
-<img src="https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/JetsonNano_interfaces__8-pin-button-header.png" width="175" height="500">
+<img src="https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/JetsonNano_interfaces__8-pin-button-header.png" width="400" height="200">
 
 Pin | Name | Description | Power 
 ----|------|-------------|-------
@@ -120,6 +120,17 @@ Pin | Name | Description | Power
 7 | Latch Set Button | Connect pin 7 and pin 8 to disable Auto-Power-On and require power button press | +5V 
 8 | Latch Set | Connect pin 7 and pin 8 to disable Auto-Power-On and require power button press | +5V
 
+## 4-Pin fan Header (J7)
+The pinout of the 4-pin fan control header at location J7 can support either a 3-pin fan connection (GND, PWR, and TACH) or a 4-pin fan connection (GND, PWR, TACH, and PWM).  Using a fan with PWM capability allows software to adjust the speed of the fan as needed. Only 5V fans are supported.
+
+<img src="https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/JetsonNano_interfaces__4-pin-fan-header.png" width="275" height="200">
+
+Pin | Description
+----|------------
+1 | Ground
+2 | +5V Power
+3 | Tachometer
+4 | PWM (Pulse Width Modulation)
 
 # Quick How-to get started
  
