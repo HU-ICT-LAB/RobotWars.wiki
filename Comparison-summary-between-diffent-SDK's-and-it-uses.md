@@ -34,11 +34,6 @@ We had found another python api framework made by a community member that looked
 
 
 ### Community made api 
-#### Pros
-Has pre-made programs, frame work has nice to have features
-
-#### Cons
-Maintained by only 1 person, 1 version outdated 
 
 | Pros| Cons|
 | ----------- | ----------- |
