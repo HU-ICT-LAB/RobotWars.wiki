@@ -13,19 +13,25 @@ The second method is using the python api from the robotmaster SDK. This uses py
 We had found another python api framework made by a community member that looked nice at first but is not needed for this project. It claims to make a more user friendly framework but what it basically does it, that it takes the original api and slaps on some extra code to make it work faster out of the box but not necessarily easier. we only use this framework to look up some examples but not use the frame itself.
 [link to SDK](https://github.com/nanmu42/robomasterpy)
 
-### Plaintext 
-#### Pros
-Easy to use, can be used in other programming languages like C, C++, Rust, Java
 
-#### Cons
-Has a few bugs, slow, socket communication only, long commands to do something
+### Plaintext 
+
+| Pros| Cons|
+| ----------- | ----------- |
+| Easy to use| Has a few bugs|
+| can be used in other programming languages like C, C++, Rust, Java| slow|
+| |socket communication only |
+| | long commands to do something |
+
 
 ### Python api 
-#### Pros
-Python programming environment, Good documentation about function, Supported by community
 
-#### Cons
-Has no framework for multi processing 
+| Pros| Cons|
+| ----------- | ----------- |
+| Python programming environment |Has no framework for multi processing|
+| Good documentation about function| |
+| Supported by community ||
+
 
 ### Community made api 
 #### Pros
@@ -33,3 +39,8 @@ Has pre-made programs, frame work has nice to have features
 
 #### Cons
 Maintained by only 1 person, 1 version outdated 
+
+| Pros| Cons|
+| ----------- | ----------- |
+| Has pre-made programs | Maintained by only 1 person|
+| Frame work has nice to have features| 1 version outdated  |
