@@ -30,6 +30,9 @@ if __name__ == '__main__':
 ```
 ![robot driving gif](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/robot_driving.gif)
 
+
+# Sources:
+## Extra example sources
 For other example codes to make the Robomaster Drive made by DJI. See the links below:
 > [Official Chassis Action](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#robomaster-chassis) (half chinese) or
 > [Github Chassis Code examples](https://github.com/dji-sdk/RoboMaster-SDK/tree/master/examples/02_chassis)
@@ -38,3 +41,6 @@ The links for the Gimbal movements are:
 > [Official Gimbal Action](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#module-robomaster.gimbal) (half chinese) or
 > [Github Gimbal Code examples](https://github.com/dji-sdk/RoboMaster-SDK/tree/master/examples/03_gimbal)
 
+## Info sources
+D. (z.d.). RoboMaster-SDK. GitHub. Geraadpleegd op 22 oktober 2021, van https://github.com/dji-sdk/RoboMaster-SDK
+RoboMaster S1 - Specifications - DJI. (z.d.). DJI Official. Geraadpleegd op 24 augustus 2021, van https://www.dji.com/robomaster-s1/specs
