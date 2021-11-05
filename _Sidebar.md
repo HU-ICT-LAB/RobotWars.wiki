@@ -47,7 +47,7 @@
 * [Connect and control via an external microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces)
 * [Connect multiple RoboMasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-connect-multiple-RoboMasters-to-a-single-point-and-what-will-be-the-requirements%3F)
 * [Server and its requirements](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements)
-* [Connect the robomaster to the server](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server-with-websockets)
+* [Connect the robomaster to the server](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server)
 
 ## Coding information
 * [Official Robotmaster API](https://robomaster-dev.readthedocs.io/en/latest/)
