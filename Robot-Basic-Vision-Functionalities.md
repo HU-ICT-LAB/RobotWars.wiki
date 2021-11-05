@@ -153,4 +153,4 @@ if __name__ == '__main__':
 
 # Sources:
 1. D. (z.d.). RoboMaster-SDK. GitHub. Geraadpleegd op 22 oktober 2021, van https://github.com/dji-sdk/RoboMaster-SDK
-2. 1. Introduction — RoboMaster Developer Guide documentation. (z.d.). RoboMaster Developer Guide. Geraadpleegd op 5 november 2021, van https://robomaster-dev.readthedocs.io/en/latest/introduction.html
+2. 1. Introduction — RoboMaster Developer Guide documentation. (z.d.). RoboMaster Developer Guide. Geraadpleegd op 22 oktober 2021, van https://robomaster-dev.readthedocs.io/en/latest/introduction.html
