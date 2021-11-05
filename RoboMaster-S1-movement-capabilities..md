@@ -42,5 +42,5 @@ The links for the Gimbal movements are:
 > [Github Gimbal Code examples](https://github.com/dji-sdk/RoboMaster-SDK/tree/master/examples/03_gimbal)
 
 ## Info sources
-1. D. (z.d.). RoboMaster-SDK. GitHub. Geraadpleegd op 22 oktober 2021, van https://github.com/dji-sdk/RoboMaster-SDK
-2. RoboMaster S1 - Specifications - DJI. (z.d.). DJI Official. Geraadpleegd op 24 augustus 2021, van https://www.dji.com/robomaster-s1/specs
+1. D. (n.d.). RoboMaster-SDK. GitHub. Retrieved October 22, 2021, from https://github.com/dji-sdk/RoboMaster-SDK
+2. RoboMaster S1 - Specifications - DJI. (n.d.). DJI Official. Retrieved August 7, 2021, from https://www.dji.com/robomaster-s1/specs
