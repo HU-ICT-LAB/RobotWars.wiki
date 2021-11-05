@@ -1,4 +1,5 @@
-Issues: [#37](../issues/#37), [#12](../issues/#12)
+## Purpose of this article
+Give information about the decisions we made and how we are going to use them.
 
 ## What kind of server do we need?
 
@@ -31,3 +32,6 @@ This function can now be called from anywhere in the local network with [server_
 So let's say we have an app running on a mobile device that is connected to the local network. From the app we can send a request to the server and the server will make the RoboMaster move forward.
 
 ![](https://i.ibb.co/17cmQNv/network-steps.png) 
+
+## Related issues
+Issues: [#37](../issues/#37), [#12](../issues/#12)
