@@ -1,11 +1,13 @@
-Issues: [#60](../issues/60)
+### Purpose of this article
+Explaining the technology and giving some examples of how to use it.
 
+## The connection
 Before we can send files or scripts to the robomaster we need to establish a connection between the robomaster and the server.
 The most logical way of doing this is to connect them trough websockets. 
 
 First we looked at the ready-made [websockets package](https://websockets.readthedocs.io/en/stable/). At first it looked like a good solution but sending files over the websockets is not much easier than using the normal socket import that is included in python so that makes the external package useless. When we tried to use the python socket and socketserver packages it was quite easy. We've created a prototype were you can connect to the server and instantly receive an test file, we're going to use this code in the project because we want to receive files on the robomaster when connecting to the server.
 
-**Server side**
+### Server
 ```python
 """Server for handling requests."""
 import socketserver
@@ -37,7 +39,7 @@ if __name__ == "__main__":
 
 ```
 
-**Client side(robomaster)**
+### Client (RoboMaster)
 ```python
 """Connects to the server and receives a file."""
 import socket
@@ -53,3 +55,9 @@ file.write(data)
 file.close()
 s.close()
 ```
+
+## Sources
+Aymeric Augustin and contributors. (2021). websockets. Websockets. Geraadpleegd op 5 november 2021, van https://websockets.readthedocs.io/en/stable/
+
+## Related Issues
+Issues: [#60](../issues/60)
