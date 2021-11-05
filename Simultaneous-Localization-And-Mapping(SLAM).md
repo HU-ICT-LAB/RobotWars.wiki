@@ -14,5 +14,5 @@ SLAM is used to solve this problem by making a loop of all the gatherd informati
 ## **TODO...**
 
 # Sources:
-1. mathworks. (z.d.). What is Slam. Geraadpleegd op 30 augustus 2021, van https://nl.mathworks.com/discovery/slam.html
-2. MATLAB. (2020, 5 augustus). Autonomous Navigation. YouTube. Geraadpleegd op 30 oktober 2021, van https://www.youtube.com/playlist?list=PLn8PRpmsu08rLRGrnF-S6TyGrmcA2X7kg
+1. mathworks. (n.d.). What is Slam. Retrieved August 30, 2021, from https://nl.mathworks.com/discovery/slam.html
+2. MATLAB. (2020, August 5). Autonomous Navigation. YouTube. Retrieved October 30, 2021, from https://www.youtube.com/playlist?list=PLn8PRpmsu08rLRGrnF-S6TyGrmcA2X7kg
