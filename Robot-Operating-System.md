@@ -1,5 +1,6 @@
 # Robot Operating System(ROS) 2.0 Foxy
-This wiki is intended for getting some basic knowledge about ROS
+This wiki is intended for getting some basic knowledge about ROS and it's modules.
+
 ### What is ROS?
 ROS is a set of software libraries and tools for building robot applications. ROS has everything you need for almost any robotics project.
 
