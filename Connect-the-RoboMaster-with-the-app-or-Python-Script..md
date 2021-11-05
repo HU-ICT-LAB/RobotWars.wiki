@@ -132,3 +132,5 @@ For more info over code to perform actions, click
 > [here](https://robomaster-dev.readthedocs.io/en/latest/python/apis.html) (incomplete but can stil be usefull).
 
 ## Info sources
+1. RoboMaster. (2020). [Computer/mobile app]. RoboMaster DJI TECHNOLOGY CO.
+2. Introduction — RoboMaster Developer Guide documentation. (n.d.). RoboMaster Developer Guide. Retrieved October 15, 2021, from https://robomaster-dev.readthedocs.io/en/latest/introduction.html
