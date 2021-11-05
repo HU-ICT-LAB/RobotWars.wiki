@@ -1,4 +1,4 @@
-# Robot Operating System(ROS) 2.0 Foxy
+## Purpose of this article
 This wiki is intended for getting some basic knowledge about ROS and it's modules.
 
 ### What is ROS?
