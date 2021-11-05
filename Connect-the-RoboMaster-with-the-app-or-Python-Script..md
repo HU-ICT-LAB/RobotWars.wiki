@@ -1,4 +1,4 @@
-Issues: [#6](../issues/6)and [#7](../issues/7) ### TODO: Klopt dit???????
+Issues: [#6](../issues/6)and [#7](../issues/7) 
 # Connecting with the app
 
 Naturaly in order to connect to the app, you need to download the app.
