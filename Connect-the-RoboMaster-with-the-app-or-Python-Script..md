@@ -123,7 +123,12 @@ ep_robot.initialize(conn_type="sta") #, sn="insert sn code of the robot") to con
 
 ep_robot.close() # closes the connect toy stop the program after the RoboMaster has performed the action note in the code
 ```
+
+# Sources:
+## Extra example sources
 For more info over code to perform actions, click 
 > [here](https://robomaster-dev.readthedocs.io/en/latest/python_sdk/robomaster.html#robomaster-action) (half chinese) or
 
 > [here](https://robomaster-dev.readthedocs.io/en/latest/python/apis.html) (incomplete but can stil be usefull).
+
+## Info sources
