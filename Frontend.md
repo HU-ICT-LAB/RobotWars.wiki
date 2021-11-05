@@ -31,7 +31,7 @@ Allmer, T., Den Bakker, L., Johnson, W., Powers, B., & Schilp, P. (2021). open-w
 
 ReactJs Team. (2021). ReactJS. Consulted on 5 november 2021, from https://reactjs.org/
 
-Open-WC. (2021). Github open-wc. Github open-wc. Geraadpleegd op 5 november 2021, van https://github.com/open-wc/open-wc
+Open-WC. (2021). Github open-wc. Github open-wc. Consulted on 5 november 2021, from https://github.com/open-wc/open-wc
 
 
 ## Related Issues
