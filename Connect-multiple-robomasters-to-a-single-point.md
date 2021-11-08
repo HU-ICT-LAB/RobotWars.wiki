@@ -1,5 +1,5 @@
 ## Purpose of this article
-Because we are going to use multiple robomasters for our project we also need to be able to control them via a central point, in this article 
+Because we are going to use multiple robomasters for our project we also need to be able to control them via a central point, in this article you will find information about connecting via the network.
 
 ## Connect multiple RoboMasters to one single point
 
