@@ -19,7 +19,7 @@ There are two ways of connecting the robomaster, you can connect directly via th
 * Learn more about connecting via the app [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
 * Learn more about how connecting via a network works [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-robomasters-to-a-single-point).
 
-## Central Hub/Server _(work in progress)_
+## Central Hub/Server _(work in progress*)_
 To be able to control all of the RoboMasters via a single point we need something like a hub or server. For now we're not quite sure how we are going to do this but we're in the middle of all the research.
 * You can learn about the server and its requirements [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements).
 * Learn about connecting the RoboMaster via websockets [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server). 
@@ -29,14 +29,14 @@ The server also needs a usable interface, we've made a webapp for that.
 * You can find more information about the webapp and our decisions [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend).
 
 
-## Artificial Intelligence _(work in progress)_
+## Artificial Intelligence _(work in progress*)_
 The RoboMaster will need features like tracking and driving/shooting autonomously. We've done alot of research and made some test scripts.
 * [Here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Basic-Vision-Functionalities) you can learn about the basic vision functionalities of the RoboMaster.
 * [Here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV) you can learn about tracking with OpenCV.
 * You can find information about OpenAI Gym Environment(reinforcement learning) [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/OpenAI-Gym-Environment).
 * [Here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Simultaneous-Localization-And-Mapping(SLAM)) you can learn about environment mapping with SLAM.
 
-## RoboMaster Expandability _(work in progress)_
+## RoboMaster Expandability _(work in progress*)_
 The RoboMaster will get an extra "brain" to give it alot of expandability options. This will also allow us to use Robot Operating System(ROS). We have also done alot of research about potential addons and what we can do with the RoboMaster.
 * Learn about the basics of the RoboMaster's parts [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview) and [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details).
 * Learn about ROS basics [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Operating-System).
@@ -50,3 +50,8 @@ The RoboMaster will get an extra "brain" to give it alot of expandability option
 
 ## Stakeholders
 We've also done a stakeholder analysis which you can find [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Stakeholders-analysis).
+
+## Extra
+***Work in progress** means that we are still physically working on and researching that part of the project.
+
+**RoboMaster** refers to the [DJI RoboMaster S1](https://www.dji.com/nl/robomaster-s1). 
