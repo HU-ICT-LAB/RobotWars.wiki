@@ -100,7 +100,7 @@ It's that simple
 # Test scripts
 
 ### Monitor Robot Address Broadcasting script
-```
+```python
 # -*- encoding: utf-8 -*-
 import socket
 
@@ -118,7 +118,7 @@ print(ip_str)
 
 
 ### Test USB/WiFi Connection Script
-```
+```python
 # -*- encoding: utf-8 -*-
 # Test environment: Python 3.6
 
@@ -179,7 +179,7 @@ if __name__ == '__main__':
 ```
 
 ### Test UART Connection Script
-```
+```python
 # -*- encoding: utf-8 -*-
 # Test environment: Python 3.6
 import serial
