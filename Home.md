@@ -44,7 +44,6 @@ The RoboMaster will get an extra "brain" to give it alot of expandability option
 * You can learn about controlling the RoboMaster with an external microcontroller [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces).
 * Learn how to read the RoboMasters' camera input [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Reading-Camera-Input-from-RoboMaster-S1).
 * Learn how the RoboMaster moves [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-S1-movement-capabilities.).
-* 
 
 
 ## Stakeholders
