@@ -1,1 +1,1 @@
-Hogeschool Utrecht 2021 | [HU INNO Project page](https://husite.nl/digitalinnovationlab/257-hogeschool-utrecht-institute-for-ict/) | Mail: ___ | 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ | [HU INNO Project page](https://husite.nl/digitalinnovationlab/257-hogeschool-utrecht-institute-for-ict/) | ![Hu Logo](https://upload.wikimedia.org/wikipedia/commons/5/56/HU_University_of_Applied_Sciences_Utrecht_logo.png) | Mail: ___ | 
