@@ -92,5 +92,6 @@ And a haarcascade file, for example [haarcascade_frontalface_default.xml](https:
 You'll probably want to change the Serial Number, 
 and play with `gimbal_speed` depending on your network lag.
 
-# Issue
-This wiki page was created for issue [#25](../issues/25)
+
+## Related issues
+**Issues:** [#25](../issues/25)
