@@ -1,5 +1,3 @@
-Issues: [#8](../issues/8), [#31](../issues/31)
-
 # Robot basic Vision Functionalities
 
 During our analysis of the basic functionalities of the hacked RoboMaster S1 (hereafter referred to as the 'robot'),
@@ -8,7 +6,7 @@ code examples for detecting Robots and Markers.
 
 ## Robot detection
 The robot has a built-in model for recognising other robots, this was included in the SDK vision module. \
-It works as a object detection machine learning algorithm, drawing a bounding box over detected robot instances. \
+It works as an object detection machine learning algorithm, drawing a bounding box over detected robot instances. \
 The following example code can be run after you connected to a network to which the robot is connected as
 well with the proper specifications.
 
@@ -78,7 +76,7 @@ if __name__ == '__main__':
 
 ## Vision Markers
 The RoboMaster company also includes Vision Markers in there product line. Since these markers were made for the robots, there naturally is 
-a built-in model for recognision. This model is just like the Robot detection described previously. The exmaple code for this is noted down below and can be run if the robot is connect to a router like described [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.#connection-via-router-with-the-python-ide).
+a built-in model for recognition. This model is just like the Robot detection described previously. The example code for this is noted down below and can be run if the robot is connect to a router like described [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.#connection-via-router-with-the-python-ide).
 
 [Source](https://github.com/dji-sdk/RoboMaster-SDK/blob/master/examples/05_vision/01_marker.py)
 ```python
@@ -154,3 +152,6 @@ if __name__ == '__main__':
 # Sources:
 1. D. (n.d.). RoboMaster-SDK. GitHub. Retrieved October 22, 2021, from https://github.com/dji-sdk/RoboMaster-SDK
 2. Introduction — RoboMaster Developer Guide documentation. (n.d.). RoboMaster Developer Guide. Retrieved October 15, 2021, from https://robomaster-dev.readthedocs.io/en/latest/introduction.html
+
+## Related issues
+**Issues:** [#8](../issues/8) & [#31](../issues/31)
