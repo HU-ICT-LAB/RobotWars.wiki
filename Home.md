@@ -1,7 +1,7 @@
 # RobotWars
 
 **Robotwars** is a project designed for the introduction day of HBO-ICT on Hogeschool Utrecht where we are making RoboMasters, a learning robot made by DJI, play lasergame autonomously. The project takes place in Q3 and Q4 of 2021. On this page you will find an overview of all of the pages with information about:
-* How to use the RoboMasters.
+* [How to use the RoboMasters.](https://github.com/HU-ICT-LAB/RobotWars/wiki#how-to-use-the-robomasters)
 * How to use the other technologies.
 * Decisions we have made.
 * Stakeholders.
