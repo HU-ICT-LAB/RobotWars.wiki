@@ -1,5 +1,3 @@
-# Reading Camera Input from RoboMaster S1
-
 *RoboMaster S1 must have the hack applied for this to work, and you must be connected to the robot on the same network for the code to work.*
 
 Use the following script while the aforementioned requirements are met;
