@@ -11,7 +11,7 @@ from robomaster import vision
 
 if __name__ == '__main__':
     ep_robot = robot.Robot()
-    ep_robot.initialize(conn_type="sta", sn="159CGAC0050QS0")  # You can find the Serial Number on top of the robot on a info card.
+    ep_robot.initialize(conn_type="sta", sn="159CGAC0050QS0")  # You can find the Serial Number on top of the robot on an info card.
 
     ep_camera = ep_robot.camera
 
@@ -28,6 +28,4 @@ if __name__ == '__main__':
 
 The img variable will continually be updated with a image from the camera, which
 is essentially a numpy array.
-
-
 
