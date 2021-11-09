@@ -10,32 +10,32 @@ You can also use the pages tab in the top-right corner to view all of the pages.
 
 ## How to use the RoboMasters.
 When the robots are completely stock they can only be controlled by the app made by DJI. You can do some programming in this app but for the goal of this project this is not enough. We need to modify the RoboMasters' software to get in full control of the RoboMaster. 
-* [Enabeling the API on S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1).
-* [Comparison summary between diffent SDK's and its uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-diffent-SDK's-and-it-uses)
+* [Enabling the API on S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1).
+* [Comparison summary between different SDK's and its uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-diffent-SDK's-and-it-uses)
 
 ## Connectivity
-There are two ways of connecting the robomaster, you can connect directly via the app or you can use a network. If we want to use multiple robots at the same we will need to setup a network.
+There are two ways of connecting the RoboMaster, you can connect directly via the app or you can use a network. If we want to use multiple robots at the same we will need to setup a network.
 * [Connect the RoboMaster with the app or Python Scripts](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
-* [Connect multiple robomasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-robomasters-to-a-single-point).
+* [Connect multiple RoboMasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-robomasters-to-a-single-point).
 
 ## Central Hub/Server _(work in progress*)_
 To be able to control all of the RoboMasters via a single point we need something like a hub or server. For now we're not quite sure how we are going to do this but we're in the middle of all the research.
 * [Server and its requirements](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements).
-* [Connect the robomaster to the server](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server). 
+* [Connect the RoboMaster to the server](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server). 
 
 ## User interface
 The server also needs a usable interface, we've made a webapp for that. 
 * [React frontend](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend).
 
 ## Artificial Intelligence _(work in progress*)_
-The RoboMaster will need features like tracking and driving/shooting autonomously. We've done alot of research and made some test scripts.
+The RoboMaster will need features like tracking and driving/shooting autonomously. We've done a lot of research and made some test scripts.
 * [Robot Basic Vision Functionalities](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Basic-Vision-Functionalities)
 * [Tracking stuff using OpenCV](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV)
 * [Information about OpenAI Gym Environment(reinforcement learning)](https://github.com/HU-ICT-LAB/RobotWars/wiki/OpenAI-Gym-Environment).
 * [Simultaneous Localization And Mapping(SLAM)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Simultaneous-Localization-And-Mapping(SLAM)) 
 
 ## RoboMaster Expandability _(work in progress*)_
-The RoboMaster will get an extra "brain" to give it alot of expandability options. This will also allow us to use Robot Operating System(ROS). We have also done alot of research about potential addons and what we can do with the RoboMaster.
+The RoboMaster will get an extra "brain" to give it a lot of expandability options. This will also allow us to use Robot Operating System(ROS). We have also done a lot of research about potential addons and what we can do with the RoboMaster.
 * Learn about the basics of the RoboMaster's parts [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview) and [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details).
 * [Robot Operating System(ROS)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Operating-System).
 * [Get started on using the NVIDIA Jetson Nano single board compute](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer).
