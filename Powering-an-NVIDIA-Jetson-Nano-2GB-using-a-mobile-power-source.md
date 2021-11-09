@@ -1,7 +1,3 @@
-**Issues:** [#45](../issues/45)
-
-
-
 This page contains information on methods of powering an NVIDIA Jetson Nano 2GB  using a mobile power source. This is necessary as a cabled connection to a stationary power source would strongly inhibit the S1's functionalities. However, this page also contains the basic information needed in order to select a correct power supply. 
 
 # Sections
@@ -38,3 +34,7 @@ During the project of 2021 we used the following hardware for powering the Jetso
 > **Voltage:** 5VDC
 > **Current:** 3A 
 > **Performance:** 15 W
+
+
+## Related issues
+**Issues:** [#45](../issues/45)
