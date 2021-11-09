@@ -12,11 +12,10 @@ You can also use the pages tab in the top-right corner to view all of the pages.
 When the robots are completely stock they can only be controlled by the app made by DJI. You can do some programming in this app but for the goal of this project this is not enough. We need to modify the RoboMasters' software to get in full control of the RoboMaster. 
 * [You can learn more about the modification](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1).
 * [Comparison summary between diffent SDK's and it uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-diffent-SDK's-and-it-uses)
-* [Connect the RoboMaster with the app or Python Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
 
 ## Connectivity
 There are two ways of connecting the robomaster, you can connect directly via the app or you can use a network. If we want to use multiple robots at the same we will need to setup a network.
-* Learn more about connecting via the app [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
+* [Connect the RoboMaster with the app or Python Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
 * [Connect multiple robomasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-robomasters-to-a-single-point).
 
 ## Central Hub/Server _(work in progress*)_
