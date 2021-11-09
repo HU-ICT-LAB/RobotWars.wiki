@@ -1,6 +1,4 @@
-**Issues:** [#9](../issues/9) [#17](../issues/17)
-
-This page contains info and a HowTo on controlling and communicating with the RoboMatser S1 using a microcontroller.
+This page contains info and a HowTo on controlling and communicating with the RoboMaster S1 using a microcontroller.
 
 # Sections
 
@@ -219,3 +217,6 @@ while True:
 # Close the serial port.
 ser.close()
 ```
+
+## Related issues
+**Issues:** [#9](../issues/9) & [#17](../issues/17)
