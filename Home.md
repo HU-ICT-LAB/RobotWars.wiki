@@ -23,10 +23,9 @@ To be able to control all of the RoboMasters via a single point we need somethin
 * [Server and its requirements](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements).
 * [Connect the robomaster to the server](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server). 
 
-## FrontEnd
+## User interface
 The server also needs a usable interface, we've made a webapp for that. 
 * [Frontend](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend).
-# TODO misschien betere title nodig voor pagina# 
 
 ## Artificial Intelligence _(work in progress*)_
 The RoboMaster will need features like tracking and driving/shooting autonomously. We've done alot of research and made some test scripts.
