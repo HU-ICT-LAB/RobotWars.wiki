@@ -16,3 +16,11 @@ be found at https://robomasterpy.nanmu.me/en/latest/api.html#commander
 
 The Hub consists out of the Hub itself and hosts Workers which are used for every user-defined subsystem. They are able to run parallel
 on Python by utilising the built-in multi-processing module. The methods and initialisers for the hub/workers can be found at https://robomasterpy.nanmu.me/en/latest/quickstart.html#framework
+
+# Sources
+RoboMasterPy link: https://github.com/nanmu42/robomasterpy/tree/master/robomasterpy 
+
+## Related issues
+**Issues:** [#4](../issues/4) & [#8](../issues/8)
+
+
