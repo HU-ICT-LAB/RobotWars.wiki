@@ -38,4 +38,4 @@ We had found another python api framework made by a community member that looked
 | Pros| Cons|
 | ----------- | ----------- |
 | Has pre-made programs | Maintained by only 1 person|
-| Frame work has nice to have features| 1 version outdated  |
+| Framework has nice to have features| 1 version outdated  |
