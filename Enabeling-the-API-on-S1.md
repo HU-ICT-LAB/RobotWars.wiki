@@ -2,10 +2,10 @@
 ![S1-EP lineup](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/main/wiki_pictures/Robomaster-S1-EP-lineup.png)
 
 In june 2019 DJI released the RoboMaster S1, aimed at introducing robotics to young children,  
-the programming freedom is limited to the accompanied app which supports scratch-blocks and a limited version of Python.
+the programming freedom is limited to the accompanying app which supports scratch-blocks and a limited version of Python.
 
-About a year later DJI released the RoboMaster EP, standing for Educational Pack. It's release was accompanied with an opensource Python SDK that runs on another computer and connects to the robot using simple TCP/UDP network traffic.  
-Naturally we (and many others) assumed the API was for the the whole RoboMaster lineup, but unfortunately it isn't and the S1 simply refuses to connect.  
+About a year later DJI released the RoboMaster EP, standing for Educational Pack. It's release was accompanied with an open source Python SDK that runs on another computer and connects to the robot using simple TCP/UDP network traffic.  
+Naturally we (and many others) assumed the API was for the whole RoboMaster lineup, but unfortunately it isn't and the S1 simply refuses to connect.  
 The community has found the two models to be technically very similar and DJI could probably add the feature with a firmware update,
 DJI's motivation to not do so is outside the scope of this project.
 
@@ -46,3 +46,5 @@ but there is of course a risk something will break, plus warranty will probably 
 
 Another risk is that DJI might patch it and prevent users from getting future updates, this was also Bruno Albuquerque's concern,  
 but to be fair this hasn't happened yet while it's been public for 7 months as of now, and there have been firmware updates from DJI.
+
+
