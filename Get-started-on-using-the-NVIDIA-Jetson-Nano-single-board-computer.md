@@ -1,5 +1,3 @@
-**Issues:** [#77](../issues/77)
-
 This page contains basic hardware and system info as well as a how-to guide on how to get started for the NVIDIA Jetson Nano.
 
 # Sections
@@ -100,11 +98,11 @@ Pin | Name | Description | Power
 5 | Latch | Connect pin 5 and pin 6 to disable Auto-Power-On and require power button press (or equivalent) | +5V
 6 | Latch Set Button | Connect pin 5 and pin 6 to disable Auto-Power-On and require power button press | +5V
 7 | Ground | | 
-8 | Reset Button | Connect normally open button to pin 7 and pin 8. Press button to initiate system reset | +1.8V
+8 | Reset Button | Connect the normally open button to pin 7 and pin 8. Press button to initiate system reset | +1.8V
 9 | Ground | |
-10 | Recovery Mode Button | Connect normally open button to pin 9 and pin 10. Hold button down while powering on the system to put it in USB Force Recovery mode | +1.8V
+10 | Recovery Mode Button | Connect the normally open button to pin 9 and pin 10. Hold button down while powering on the system to put it in USB Force Recovery mode | +1.8V
 11 | Ground | | 
-12 | Power Button | Connect normally open button to pin 11 and pin 12. Temporarily press button to initiate power-on if Auto-Power-On disabled (pin 5 and pin 6 connected) | +5V
+12 | Power Button | Connect the normally open button to pin 11 and pin 12. Temporarily press button to initiate power-on if Auto-Power-On disabled (pin 5 and pin 6 connected) | +5V
 
 ## 8-Pin Button Header (J11)
 This is an alternate 8-Pin (2x4) button header that can be soldered on the carrier board in location J11 and used in alternative of the main button header.
@@ -113,11 +111,11 @@ This is an alternate 8-Pin (2x4) button header that can be soldered on the carri
 
 Pin | Name | Description | Power 
 ----|------|-------------|-------
-1 | Power Button | Connect normally open button to pin 1 and pin 2. Temporarily press button to initiate power-on if Auto-Power-On disabled (pin 7 and pin 8 connected) | +5V
+1 | Power Button | Connect the normally open button to pin 1 and pin 2. Temporarily press button to initiate power-on if Auto-Power-On disabled (pin 7 and pin 8 connected) | +5V
 2 | Ground | | 
-3 | Force Recovery Button | Connect normally open button to pin 3 and pin 4. Hold button down while powering on the system to put it in USB Force Recovery mode | +1.8V
+3 | Force Recovery Button | Connect the normally open button to pin 3 and pin 4. Hold button down while powering on the system to put it in USB Force Recovery mode | +1.8V
 4 | Ground | | 
-5 | Reset Button | Connect normally open button to pin 5 and pin 6. Press button to initiate system reset | +1.8V
+5 | Reset Button | Connect the normally open button to pin 5 and pin 6. Press button to initiate system reset | +1.8V
 6 | Ground | | 
 7 | Latch Set Button | Connect pin 7 and pin 8 to disable Auto-Power-On and require power button press | +5V 
 8 | Latch Set | Connect pin 7 and pin 8 to disable Auto-Power-On and require power button press | +5V
@@ -133,4 +131,9 @@ Pin | Description
 2 | +5V Power
 3 | Tachometer
 4 | PWM (Pulse Width Modulation)
+
+## Related issues
+**Issues:** [#77](../issues/77)
+
+
 
