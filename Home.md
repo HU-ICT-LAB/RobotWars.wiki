@@ -11,11 +11,11 @@ You can also use the pages tab in the top-right corner to view all of the pages.
 ## How to use the RoboMasters.
 When the robots are completely stock they can only be controlled by the app made by DJI. You can do some programming in this app but for the goal of this project this is not enough. We need to modify the RoboMasters' software to get in full control of the RoboMaster. 
 * [Enabeling the API on S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1).
-* [Comparison summary between diffent SDK's and it uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-diffent-SDK's-and-it-uses)
+* [Comparison summary between diffent SDK's and its uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-diffent-SDK's-and-it-uses)
 
 ## Connectivity
 There are two ways of connecting the robomaster, you can connect directly via the app or you can use a network. If we want to use multiple robots at the same we will need to setup a network.
-* [Connect the RoboMaster with the app or Python Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
+* [Connect the RoboMaster with the app or Python Scripts](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-RoboMaster-with-the-app-or-Python-Script.).
 * [Connect multiple robomasters to a single point](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-robomasters-to-a-single-point).
 
 ## Central Hub/Server _(work in progress*)_
@@ -25,13 +25,13 @@ To be able to control all of the RoboMasters via a single point we need somethin
 
 ## User interface
 The server also needs a usable interface, we've made a webapp for that. 
-* [Frontend](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend).
+* [React frontend](https://github.com/HU-ICT-LAB/RobotWars/wiki/Frontend).
 
 ## Artificial Intelligence _(work in progress*)_
 The RoboMaster will need features like tracking and driving/shooting autonomously. We've done alot of research and made some test scripts.
 * [Robot Basic Vision Functionalities](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Basic-Vision-Functionalities)
 * [Tracking stuff using OpenCV](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV)
-* [You can find information about OpenAI Gym Environment(reinforcement learning)](https://github.com/HU-ICT-LAB/RobotWars/wiki/OpenAI-Gym-Environment).
+* [Information about OpenAI Gym Environment(reinforcement learning)](https://github.com/HU-ICT-LAB/RobotWars/wiki/OpenAI-Gym-Environment).
 * [Simultaneous Localization And Mapping(SLAM)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Simultaneous-Localization-And-Mapping(SLAM)) 
 
 ## RoboMaster Expandability _(work in progress*)_
@@ -41,7 +41,7 @@ The RoboMaster will get an extra "brain" to give it alot of expandability option
 * [Get started on using the NVIDIA Jetson Nano single board compute](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer).
 * [Powering an NVIDIA Jetson Nano 2GB using a mobile power source](https://github.com/HU-ICT-LAB/RobotWars/wiki/Powering-an-NVIDIA-Jetson-Nano-2GB-using-a-mobile-power-source).
 * [Guide on installing and testing the ROS2 framework on a microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/Guide-on-installing-and-testing-the-ROS2-framework-on-a-microcontroller).
-* [You can learn about controlling the RoboMaster with an external microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces).
+* [Learn about controlling the RoboMaster with an external microcontroller, communication protocols and hardware interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces).
 * [Reading Camera Input from RoboMaster S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Reading-Camera-Input-from-RoboMaster-S1).
 * [RoboMaster S1 movement capabilities.](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-S1-movement-capabilities.).
 
