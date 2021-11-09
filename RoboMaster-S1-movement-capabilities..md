@@ -1,13 +1,12 @@
-Issue: [#6](../issues/6)
 # Which actions can the RoboMaster perform in terms of movement?
 ## Driving directions
-The RoboMaster has omni-wheels instead of normal wheels as stated in: [S1 Hardware Details](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details). With these wheels de RoboMaster can drive in all direction in an 360 degree radius around himself. This that the RoboMaster can drive not just Forward and backward, but also sideways or an combination where the RoboMaster goes Forward/Backward while at the same time sideways. 
+The RoboMaster has omni-wheels instead of normal wheels as stated in: [S1 Hardware Details](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details). With these wheels de RoboMaster can drive in all directions in a 360 degree radius around himself. This means that the RoboMaster can drive not just Forward and backward, but also sideways or a combination where the RoboMaster goes Forward/Backward while at the same time sideways. 
 
 ## Gimbal limitations
-The RoboMaster Blaster can turn around 540 degrees or 270 degrees in both directions when facing forward. With this the RoboMaster can aim in all directions without moving its chassis. Besides the ability to turn left or richt, the RoboMasters Blaster also has the ability to move up and down. When facing forward, the Blaster can move 24 degrees down and 41 degrees up.
+The RoboMaster Blaster can turn around 540 degrees or 270 degrees in both directions when facing forward. With this the RoboMaster can aim in all directions without moving its chassis. Besides the ability to turn left or right, the RoboMasters Blaster also has the ability to move up and down. When facing forward, the Blaster can move 24 degrees down and 41 degrees up.
 
 # Code to perform the movement actions
-The code that you can see here first moves the RoboMaster 0.5 meter foreword, second it moves 0.5 meter to the right, third it turns 90 degrees and last. It returns to its starting position in one go instead of steps and recenters the gimbal if necessary.
+The code that you can see here first moves the RoboMaster 0.5 meter forward, second it moves 0.5 meter to the right, third it turns 90 degrees and last. It returns to its starting position in one go instead of steps and recenters the gimbal if necessary.
 ```python
 from robomaster import robot
 from time import sleep
@@ -44,3 +43,6 @@ The links for the Gimbal movements are:
 ## Info sources
 1. Introduction — RoboMaster Developer Guide documentation. (n.d.). RoboMaster Developer Guide. Retrieved October 15, 2021, from https://robomaster-dev.readthedocs.io/en/latest/introduction.html
 2. RoboMaster S1 - Specifications - DJI. (n.d.). DJI Official. Retrieved August 7, 2021, from https://www.dji.com/robomaster-s1/specs
+
+## Related issues
+**Issues:** [#6](../issues/6)
