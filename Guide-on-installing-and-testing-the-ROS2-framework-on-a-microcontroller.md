@@ -1,5 +1,3 @@
-**Issues:** [#76](../issues/76) 
-
 This page contains info on how to install and test the ROS2 framework on the NVIDIA Jetson Nano 2GB microcontroller with Ubuntu 20.04 OS.
 
 # Sections
@@ -26,3 +24,6 @@ https://nvidia-ai-iot.github.io/ros2_jetson/
 
 
 # Running the test
+
+## Related issues
+**Issues:** [#76](../issues/76) 
