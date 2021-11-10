@@ -21,13 +21,13 @@ For our project this won't be a problem but since other students will possibly c
 
 ### AWS
 - Database service is free.
-- File storage service is paid after 2 months of free use
-This will be a problem.
+- File storage service is paid after 2 months of free use,
+this will be a problem.
 
 ### Heroku
 - The ready-made service of Heroku is postgresql, should be sufficient for our needs.
 - There is no file storage in the ready-made service.
-This will be a problem since we will need to create our own solution and that will take unnessecairy time.
+this will be a problem since we will need to create our own solution and that will take unnessecairy time.
 
 ### Firebase (firebaseadmin for python)
 - Has it's own free (realtime)database system.
@@ -40,7 +40,6 @@ This will be a problem since we will need to create our own solution and that wi
 - Connection with python is hard since oracle is mainly uses for Java.
 
 ### Google cloud
-Heeft opzich dezelfde functionaliteiten als firebase maar onze sd'er heeft al ervaring met firebase
 - Same functionalities as firebase.
 - May be a bit too complex for our needs.
 
