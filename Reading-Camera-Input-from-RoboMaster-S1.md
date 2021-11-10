@@ -1,6 +1,7 @@
 *RoboMaster S1 must have the hack applied for this to work, and you must be connected to the robot on the same network for the code to work.*
 
-Use the following script while the aforementioned requirements are met;
+Use the following script adapted and slightly adjusted from this [SDK documentation examples page](https://github.com/dji-sdk/RoboMaster-SDK/blob/master/examples/04_camera/02_video_strategy.py) while the aforementioned requirements are met;
+
 (Please note that you will need to install the imported modules mentioned in the script below)
 
 ```python
