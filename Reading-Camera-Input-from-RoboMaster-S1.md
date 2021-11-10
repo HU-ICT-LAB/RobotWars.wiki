@@ -29,3 +29,5 @@ if __name__ == '__main__':
 The img variable will continually be updated with a image from the camera, which
 is essentially a numpy array.
 
+## Related issues
+**Issues:** [#8](../issues/8), [#25](../issues/25), [#31](../issues/31)
