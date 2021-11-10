@@ -22,6 +22,7 @@ There are two ways of connecting the RoboMaster, you can connect directly via th
 To be able to control all of the RoboMasters via a single point we need something like a hub or server. For now we're not quite sure how we are going to do this but we're in the middle of all the research.
 * [Server and its requirements](https://github.com/HU-ICT-LAB/RobotWars/wiki/Server-and-its-requirements).
 * [Connect the RoboMaster to the server](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-the-robomaster-to-the-server). 
+* [Database comparison](https://github.com/HU-ICT-LAB/RobotWars/wiki/Database-Comparison)
 
 ## User interface
 The server also needs a usable interface, we've made a webapp for that. 
