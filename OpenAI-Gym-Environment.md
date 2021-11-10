@@ -52,4 +52,5 @@ an action that the agent should take in this context.
 ## Related issues
 **Issues:** [#38](../issues/38)
 
-
+## APA Sources
+- O. (z.d.). Gym: A toolkit for developing and comparing reinforcement learning algorithms. Read on 10 november 2021, from https://gym.openai.com/docs/#environments
