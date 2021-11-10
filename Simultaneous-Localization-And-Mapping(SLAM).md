@@ -1,7 +1,7 @@
 # SLAM introduction
 SLAM is like the name says, a type of problem, one where a robot needs to map an environment while simultaneously locating itself within that environment, there are many different algorithms to solve these problems. It's relatively easy when there are no errors in the sensor data, but the real problem is handling sensor noise and drift.
 
-![error slam](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/error_slam.png)
+![error slam](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/error_slam.PNG)
 
 The basic concept is that the robot is moving through the environment, most of the time an initial movement guess is made using odometry and using this is combined with it's observations to construct a map. Once the robot sees it's at a spot it's been before, it corrects the previous assumptions: making current location, previous path, and map more accurate. 
 
