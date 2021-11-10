@@ -32,3 +32,6 @@ is essentially a numpy array.
 
 ## Related issues
 **Issues:** [#8](../issues/8), [#25](../issues/25), [#31](../issues/31)
+
+## APA Sources
+- Build software better, together. (z.d.). Geraadpleegd op 10 november 2021, van https://github.com/dji-sdk/RoboMaster-SDK/blob/master/examples/04_camera/02_video_strategy.py
