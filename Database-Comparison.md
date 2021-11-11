@@ -53,11 +53,11 @@ Heroku. (2021). Fully Managed Database as a Service - PostgreSQL | Heroku. Visit
 
 Microsoft. (2021). No-SQL Database Azure. Microsoft Azure. Visited on 10 november 2021, from https://azure.microsoft.com/nl-nl/free/cosmos-db/search/?&ef_id=Cj0KCQiA-K2MBhC-ARIsAMtLKRvYbGEINoajCo_5rGgeWlKy7Z8PVOl6AqBcCBv62-Lo2onRTqNEknUaAr1gEALw_wcB:G:s&OCID=AID2200221_SEM_Cj0KCQiA-K2MBhC-ARIsAMtLKRvYbGEINoajCo_5rGgeWlKy7Z8PVOl6AqBcCBv62-Lo2onRTqNEknUaAr1gEALw_wcB:G:s&gclid=Cj0KCQiA-K2MBhC-ARIsAMtLKRvYbGEINoajCo_5rGgeWlKy7Z8PVOl6AqBcCBv62-Lo2onRTqNEknUaAr1gEALw_wcB
 
-Google. (2021b). Google Cloud documentation | Documentation. Google Cloud. Geraadpleegd op 10 november 2021, van https://cloud.google.com/docs
+Google. (2021b). Google Cloud documentation | Documentation. Google Cloud. Visited on 10 november 2021, from https://cloud.google.com/docs
 
 Amazon. (2021). AWS Database. Amazon Web Services, Inc. Geraadpleegd op 10 november 2021, van https://aws.amazon.com/free/database/?trk=ps_a134p000007ChVwAAK&trkCampaign=acq_paid_search_brand&sc_channel=PS&sc_campaign=acquisition_BEN&sc_publisher=Google&sc_category=Database&sc_country=BEN&sc_geo=EMEA&sc_outcome=acq&sc_detail=amazon%20cloud%20database&sc_content=Cloud%20Database_e&sc_matchtype=e&sc_segment=548919005925&sc_medium=ACQ-P|PS-GO|Brand|Desktop|SU|Database|Solution|BEN|EN|Text&s_kwcid=AL!4422!3!548919005925!e!!g!!amazon%20cloud%20database&ef_id=Cj0KCQiA-K2MBhC-ARIsAMtLKRsLmQ73QTthhgPqNH2EOnc2GAX23AVeLGhBrNKjV1qwU_JU8_JIwwcaAgG5EALw_wcB:G:s&s_kwcid=AL!4422!3!548919005925!e!!g!!amazon%20cloud%20database
 
-Oracle. (2021). Oracle cloud. Oracle cloud. Geraadpleegd op 2021, van https://www.oracle.com/nl/cloud/
+Oracle. (2021). Oracle cloud. Oracle cloud. Visited on 2021, from https://www.oracle.com/nl/cloud/
 
 ## Related Issues:
 [issue 86](../issues/86)
