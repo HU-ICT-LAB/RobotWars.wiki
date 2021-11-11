@@ -47,4 +47,7 @@ but there is of course a risk something will break, plus warranty will probably 
 Another risk is that DJI might patch it and prevent users from getting future updates, this was also Bruno Albuquerque's concern,  
 but to be fair this hasn't happened yet while it's been public for 7 months as of now, and there have been firmware updates from DJI.
 
+# Sources
+Albuquerque, B. (2020, June 27). Robomaster S1 with EP SDK: Ball Tracking Demo. DJI FORUM. Retrieved November 11, 2021, from https://forum.dji.com/thread-219160-1-1.html. 
 
+Albuquerque, B. (2021, March 3). r/robomasters1 - robomaster S1 SDK hack. Reddit. Retrieved November 11, 2021, from https://www.reddit.com/r/RobomasterS1/comments/lwx45c/robomaster_s1_sdk_hack. 
