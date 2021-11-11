@@ -92,6 +92,9 @@ And a haarcascade file, for example [haarcascade_frontalface_default.xml](https:
 You'll probably want to change the Serial Number, 
 and play with `gimbal_speed` depending on your network lag.
 
+# Sources:
+1. D. (n.d.). RoboMaster-SDK. GitHub. Retrieved October 22, 2021, from https://github.com/dji-sdk/RoboMaster-SDK
+2. Introduction — RoboMaster Developer Guide documentation. (n.d.). RoboMaster Developer Guide. Retrieved October 15, 2021, from https://robomaster-dev.readthedocs.io/en/latest/introduction.html
 
 ## Related issues
 **Issues:** [#25](../issues/25)
