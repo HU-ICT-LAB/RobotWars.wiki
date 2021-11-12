@@ -2,9 +2,9 @@ This page contains info and a HowTo on controlling and communicating with the Ro
 
 # Sections
 
-* [Hardware Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/hardware-interfaces)
-* [Control Using Raspberry PI](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/#control-using-raspberry-pi)
-* [Test Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/#test-scripts)
+* [Hardware Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/Controlling-the-RoboMaster-with-an-External-Microcontroller#hardware-interfaces)
+* [Control Using Raspberry PI](https://github.com/HU-ICT-LAB/RobotWars/wiki/Controlling-the-RoboMaster-with-an-External-Microcontroller#control-using-raspberry-pi-via-usb-connection)
+* [Test Script](https://github.com/HU-ICT-LAB/RobotWars/wiki/Controlling-the-RoboMaster-with-an-External-Microcontroller#test-scripts)
 
 # Hardware Interfaces
 There are three methods of communication between a microcontroller and a RoboMaster: 
@@ -89,7 +89,7 @@ steps:
 2. Connect the Micro-SD card to a PC and install the _Raspberry OS__ on it using the imager
 3. Connect the raspberry PI to a monitor using the HDMI interface (Or use a headless connection, as long as the RPI can be accessed)
 4. Start the S1 
-5. Connect the microcontroller to the smart central control of the S1 via the [USB input](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-control-the-RoboMaster-with-an-External-Microcontroller-and-with-what-communication-protocols-and-hardware-interfaces/_edit#usb)
+5. Connect the microcontroller to the smart central control of the S1 via the [USB input](https://github.com/HU-ICT-LAB/RobotWars/wiki/Controlling-the-RoboMaster-with-an-External-Microcontroller#usb)
 6. Download the `Test USB/WiFi Connection Script` found in this page's "Test Script" section and uncomment the IP address corresponding to the USB connection method. 
 7. Finally, run the test script to start executing [SDK commands](https://robomaster-dev.readthedocs.io/en/latest/text_sdk/apis.html). 
 
