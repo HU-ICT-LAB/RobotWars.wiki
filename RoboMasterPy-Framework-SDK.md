@@ -15,7 +15,7 @@ The Hub consists out of the Hub itself and hosts Workers which are used for ever
 on Python by utilising the built-in multi-processing module. The methods and initialisers for the hub/workers can be found at https://robomasterpy.nanmu.me/en/latest/quickstart.html#framework
 
 # Sources
-RoboMasterPy link: https://github.com/nanmu42/robomasterpy/tree/master/robomasterpy 
+N. (n.d.). robomasterpy/robomasterpy at master · nanmu42/robomasterpy. GitHub. Retrieved September 27, 2021, from https://github.com/nanmu42/robomasterpy/tree/master/robomasterpy
 
 ## Related issues
 **Issues:** [#4](../issues/4) & [#8](../issues/8)
