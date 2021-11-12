@@ -218,5 +218,8 @@ while True:
 ser.close()
 ```
 
+## Sources
+1. DJI. (n.d.). Third-party Platform Communication — RoboMaster Developer Guide documentation. RoboMaster Developer Documentation. Retrieved November 12, 2021, from https://robomaster-dev.readthedocs.io/en/latest/third_part_comm.html
+
 ## Related issues
 **Issues:** [#9](../issues/9) & [#17](../issues/17)
