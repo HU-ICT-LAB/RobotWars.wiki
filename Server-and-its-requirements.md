@@ -4,7 +4,7 @@ Give information about the decisions we made and how we are going to use them.
 ## What kind of server do we need?
 
 ### Hardware
-In [How to connect to multiple robots](https://github.com/HU-ICT-LAB/RobotWars/wiki/How-to-connect-multiple-RoboMasters-to-a-single-point-and-what-will-be-the-requirements%3F) we have learned that the amount of data that will need to be transferred is rather small. Because of this any regular modern laptop or computer is sufficient.
+In [How to connect to multiple robots](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-RoboMasters-to-a-single-point) we have learned that the amount of data that will need to be transferred is rather small. Because of this any regular modern laptop or computer is sufficient.
 
 ### Software
 Since we just want to send requests and get some information in return an API is the best technology for our goal.
