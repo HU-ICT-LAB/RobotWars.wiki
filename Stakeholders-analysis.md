@@ -71,3 +71,6 @@ People visit open days mainly to orientate themselves on the choice of a bachelo
 to find out what it is like to study at the Utrecht University of Applied Sciences. The ultimate goal is to make
 the right choice of study that suits them, with the lowest possible risk of dropping out because the
 course does not suit them. 
+
+## Related issues
+**Issues:** [#92](../issues/33) 
