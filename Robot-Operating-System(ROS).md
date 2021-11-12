@@ -28,3 +28,6 @@ Actions look like a combination between services and topics. They consist of thr
 ## Sources
 Open Robotics. (2021). ROS 2 Foxy Documentation. 
 ROS 2 Foxy Documentation. Consulted on 5 november 2021, from https://docs.ros.org/en/foxy/index.html
+
+## Related issues
+**Issues:** [#92](../issues/92) 
