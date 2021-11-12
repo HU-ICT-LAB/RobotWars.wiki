@@ -49,8 +49,10 @@ hold the pole upwards as long as possible. The episode terminates when the pole 
 100 timesteps have passed. During the episode sequence various variables are produced from the `env.step()` method, which takes
 an action that the agent should take in this context.
 
+
+
+## Sources
+- O. (z.d.). Gym: A toolkit for developing and comparing reinforcement learning algorithms. Read on 10 november 2021, from https://gym.openai.com/docs/#environments
+
 ## Related issues
 **Issues:** [#38](../issues/38)
-
-## APA Sources
-- O. (z.d.). Gym: A toolkit for developing and comparing reinforcement learning algorithms. Read on 10 november 2021, from https://gym.openai.com/docs/#environments
