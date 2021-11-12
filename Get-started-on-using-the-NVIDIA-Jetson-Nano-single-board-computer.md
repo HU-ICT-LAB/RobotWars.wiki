@@ -47,9 +47,9 @@ The official ["Get-started Jetson Nano 2GB" tutorial](https://developer.nvidia.c
 
 [J5] Camera connector for MIPI-CSI2 camera. See camera section
 
-[J6] [40-pin header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#40-pin-header-j6) : Includes power pins ( +5V/+3.3V) and interface signal pins for I2C (2x), UART, SPI (2x), I2S, and GPIOs
+[J6] [40-pin header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer#40-pin-header-j6) : Includes power pins ( +5V/+3.3V) and interface signal pins for I2C (2x), UART, SPI (2x), I2S, and GPIOs
 
-[J7] [4-pin fan control header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#4-pin-fan-header-j7). Pulse Width Modulation (PWM) output and tachometer input are supported
+[J7] [4-pin fan control header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/#4-pin-fan-header-j7). Pulse Width Modulation (PWM) output and tachometer input are supported
 
 [J8] Optional coin-cell socket
 
@@ -57,9 +57,9 @@ The official ["Get-started Jetson Nano 2GB" tutorial](https://developer.nvidia.c
 
 [J10] Stack of two USB 2.0 type A connectors supporting Host Mode only
 
-[J11] Optional [button header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#8-pin-button-header-j11) (2x4); Includes connections for Reset/Force Recovery/Power Buttons, and Auto-power-on disable
+[J11] Optional [button header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/#8-pin-button-header-j11) (2x4); Includes connections for Reset/Force Recovery/Power Buttons, and Auto-power-on disable
 
-[J12] [Button header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/_edit#12-pin-button-header-j12) (1x12); Includes connections for power LED, Reset/Force Recovery/Power Buttons, UART, and Auto-power-on disable
+[J12] [Button header](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer/#12-pin-button-header-j12) (1x12); Includes connections for power LED, Reset/Force Recovery/Power Buttons, UART, and Auto-power-on disable
 
 [J13] Micro-USB 2.0 connector supporting Recovery Mode and Device Mode
 
