@@ -34,6 +34,7 @@ The RoboMaster will need features like tracking and driving/shooting autonomousl
 * [Tracking stuff using OpenCV](https://github.com/HU-ICT-LAB/RobotWars/wiki/Tracking-stuff-using-OpenCV)
 * [Information about OpenAI Gym Environment(reinforcement learning)](https://github.com/HU-ICT-LAB/RobotWars/wiki/OpenAI-Gym-Environment).
 * [Simultaneous Localization And Mapping(SLAM)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Simultaneous-Localization-And-Mapping(SLAM)) 
+* [Path finding using RRT*](https://github.com/HU-ICT-LAB/RobotWars/wiki/Path-finding-using-RRT*)
 
 ## RoboMaster Expandability _(work in progress*)_
 The RoboMaster will get an extra "brain" to give it a lot of expandability options. This will also allow us to use the Robot Operating System(ROS). We have also done a lot of research about potential addons and what we can do with the RoboMaster.
