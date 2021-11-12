@@ -18,7 +18,7 @@ The green circle is the goal, the red tank is the robot.
 you can see the path being made pretty fast and then refined to be shorter/smoother.
 Becuase the tree is built from the goal and maps the whole space, we can move the robot without needing to change the tree, effectively we have a short path from any point in the space to the goal.
 
-In this gif we moved the robot manually with the cursor but all the real robot can also follow this, all the sensor data is collected to update the virtual model. One of the problems is that the physical robot's location drifts over time, we want to solve this by using [SLAM](https://github.com/HU-ICT-LAB/RobotWars/wiki/Simultaneous-Localization-And-Mapping(SLAM)).
+In this gif we moved the robot manually with the cursor but the real robot can also follow this, all the sensor data is collected to update the virtual model. One of the problems is that the physical robot's location drifts over time, we want to solve this by using [SLAM](https://github.com/HU-ICT-LAB/RobotWars/wiki/Simultaneous-Localization-And-Mapping(SLAM)).
 
 # Sources
 Douglas, B. (2020). Autonomous navigation. YouTube. Retrieved November 12, 2021, from https://www.youtube.com/playlist?list=PLn8PRpmsu08rLRGrnF-S6TyGrmcA2X7kg. 
