@@ -73,4 +73,4 @@ the right choice of study that suits them, with the lowest possible risk of drop
 course does not suit them. 
 
 ## Related issues
-**Issues:** [#92](../issues/33) 
+**Issues:** [#33](../issues/33) 
