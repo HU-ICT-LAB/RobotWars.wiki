@@ -132,6 +132,11 @@ Pin | Description
 3 | Tachometer
 4 | PWM (Pulse Width Modulation)
 
+
+## Sources
+1. NVIDIA. (2020, December 11). Getting Started with Jetson Nano 2GB Developer Kit. NVIDIA Getting Started Jetson Nano 2GB. Retrieved November 12, 2021, from https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#intro
+2. NVIDIA. (2020a, October 29). Jetson Nano 2GB Developer Kit. NVIDIA Jetson Nano 2GB Developer Kit. Retrieved November 12, 2021, from https://developer.nvidia.com/embedded/jetson-nano-2gb-developer-kit
+
 ## Related issues
 **Issues:** [#77](../issues/77)
 
