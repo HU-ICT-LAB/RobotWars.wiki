@@ -75,8 +75,7 @@ course does not suit them.
 # Sources
 
 Hogeschool Utrecht. (2021, September 30). HU als organisatie. Opgehaald van Hogeschool Utrecht:
-https://www.hu.nl/organisatie#:~:text=Hogeschool%20Utrecht%20(HU)%20begeleidt%20stude
-nten,dat%20ze%20willen%20blijven%20leren.
+https://www.hu.nl/organisatie#:~:text=Hogeschool%20Utrecht%20(HU)%20begeleidt%20studenten,dat%20ze%20willen%20blijven%20leren.
 
 http://stakeholdertheory.org/. (2021). About the Stakeholder Theory. Opgehaald van Stakeholder
 Theory: http://stakeholdertheory.org/about/
