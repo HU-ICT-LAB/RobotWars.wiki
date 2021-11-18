@@ -72,5 +72,14 @@ to find out what it is like to study at the Utrecht University of Applied Scienc
 the right choice of study that suits them, with the lowest possible risk of dropping out because the
 course does not suit them. 
 
+# Sources
+
+Hogeschool Utrecht. (2021, September 30). HU als organisatie. Opgehaald van Hogeschool Utrecht:
+https://www.hu.nl/organisatie#:~:text=Hogeschool%20Utrecht%20(HU)%20begeleidt%20stude
+nten,dat%20ze%20willen%20blijven%20leren.
+
+http://stakeholdertheory.org/. (2021). About the Stakeholder Theory. Opgehaald van Stakeholder
+Theory: http://stakeholdertheory.org/about/
+
 ## Related issues
 **Issues:** [#33](../issues/33) 
