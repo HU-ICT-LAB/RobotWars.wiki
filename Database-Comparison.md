@@ -21,8 +21,8 @@ For our project this won't be a problem but since other students will possibly c
 
 ### AWS
 - Database service is free.
-- File storage service is paid after 2 months of free use,
-this will be a problem.
+- We have access to the aws academy program via school.
+- One downside is is that we only have 100$ budget per account, this will maybe lead to the issue that we will need to migrate the database to another account to get a new 100$ budget.
 
 ### Heroku
 - The ready-made service of Heroku is postgresql, should be sufficient for our needs.
@@ -34,6 +34,7 @@ this will be a problem since we will need to create our own solution and that wi
 - Has free file storage which is linkable to the database.
 - Our software developer has worked with this before.
 - Connection with python might be a bit hard.
+- The max limit of data stored is 1Gib, this will be a problem.
 
 ### Oracle cloud
 - Same functionalities as firebase.
@@ -41,10 +42,11 @@ this will be a problem since we will need to create our own solution and that wi
 
 ### Google cloud
 - Same functionalities as firebase.
+- Creditcard needs to be added to the account.
 - May be a bit too complex for our needs.
 
 ### Our pick
-Google cloud, Oracle cloud and Firebase are good options for our needs. Since our Software Developer has some experience with Firebase and the other options are not better than Firebase we will go for Firebase.
+Google cloud, Oracle cloud and Firebase are good options for our needs. Our first option will actually be FireBase but since the max storage limit is so low it won't work for us. The next best option will be AWS because we will have 100$ credit per account without needing to use a creditcard.
 
 ## Sources:
 Google. (2021). Firebase Documentation. Firebase Docs. Visited on 10 november 2021, from https://firebase.google.com/docs
