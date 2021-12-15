@@ -8,7 +8,8 @@ In a literature search, we found a [paper](https://openproceedings.org/2021/conf
 
 With the workflow realised, a set of conceptual pseudocode was written to realize the framework which will power the workflow.
 
-```Pseudocode Training Workflow
+```
+Pseudocode Training Workflow
 
 # AI-Hub functions
 
@@ -57,7 +58,8 @@ def send_policy():
 	"Returns the newest policy with the highest version number"
 	connect to AWS MySQL
 	request policy with highest version number
-	return policy```
+	return policy
+```
 
 The implementation of the pseudocode may change in future user stories.
 
