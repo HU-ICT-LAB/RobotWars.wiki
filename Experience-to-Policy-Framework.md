@@ -4,7 +4,9 @@ Issues: [#91](../issues/91)
 
 In order to facilitate the development of policies from the experience database, a proper workflow - facilitated by a framework - must be realised.
 
-In a literature search, we found a [paper](https://openproceedings.org/2021/conf/edbt/p264.pdf)[1] that went in depth about a possible reinforcement learing workflow. We took several elements from this research - in particular the prioritised replay buffer - for use in our own version of the workflow.
+In a literature search, we found a [paper](https://openproceedings.org/2021/conf/edbt/p264.pdf)[1] that went in depth about a possible reinforcement learing workflow. We took several elements from this research - in particular the prioritised replay buffer - for use in our own version of the workflow. It has been processed into a diagram and is visible below.
+
+[[https://github.com/HU-ICT-LAB/RobotWars/blob/feature/91-workflow/wiki_pictures/workflow_diagram.png]]
 
 With the workflow realised, a set of conceptual pseudocode was written to realize the framework which will power the workflow.
 
