@@ -29,7 +29,7 @@ For our project this won't be a problem but since other students will possibly c
 - There is no file storage in the ready-made service.
 this will be a problem since we will need to create our own solution and that will take unnessecairy time.
 
-### Firebase (firebaseadmin for python)
+### Firebase
 - Has it's own free (realtime)database system.
 - Has free file storage which is linkable to the database.
 - Our software developer has worked with this before.
@@ -46,7 +46,7 @@ this will be a problem since we will need to create our own solution and that wi
 - May be a bit too complex for our needs.
 
 ### Our pick
-Google cloud, Oracle cloud and Firebase are good options for our needs. Our first option will actually be FireBase but since the max storage limit is so low it won't work for us. The next best option will be AWS because we will have 100$ credit per account without needing to use a creditcard.
+Google cloud, Oracle cloud and Firebase are good options for our needs. Our first option would actually be FireBase but since the max storage limit is so low it won't work for us. The next best option will be AWS because we will have 100$ credit per account without needing to use a creditcard.
 
 ## Sources:
 Google. (2021). Firebase Documentation. Firebase Docs. Visited on 10 november 2021, from https://firebase.google.com/docs
