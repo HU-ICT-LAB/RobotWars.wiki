@@ -28,7 +28,7 @@ We need a simple menu where we can control all of the api calls such as starting
 
 For a later version we would also like to add live camera feed to the webapp. It would be a very simple page:
 
-![Wireframe of webapp camera feed](https://github.com/HU-ICT-LAB/RobotWars/blob/feature/130-update-sd-documentation/wiki_pictures/wireframe_webapp_camera_feed.png)
+![Wireframe of webapp camera feed](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/wireframe_webapp_camera_feed.png)
 
 ## Sources
 Allmer, T., Den Bakker, L., Johnson, W., Powers, B., & Schilp, P. (2021). open-wc. Open Web Components. Consulted on 5 november 2021, from https://open-wc.org/
