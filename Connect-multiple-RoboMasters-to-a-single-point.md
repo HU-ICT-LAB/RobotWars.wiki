@@ -3,7 +3,7 @@ Because we are going to use multiple RoboMasters for our project we also need to
 
 ## Connect multiple RoboMasters to one single point
 
-We need to know how we can connect all of the RoboMasters to a single point. Since the robots can be controlled by 2.4ghz, 5.1ghz and 5.8ghz which are all wifi frequencies the most viable option would be to just use any standard wifi capable router.
+We need to know how we can connect all of the RoboMasters to a single point. Since the robots can be controlled by 2.4ghz and 5ghz wifi frequencies the most viable option would be to just use any standard wifi router.
 
 The first thing we have tried is connecting all of the RoboMasters to the schoollab network in our school building. It was working to some extent but the responsiveness of the RoboMasters was not great. The issues we've encountered were probably due to the network being quite busy with other students logged in on the network. The next option was to create our own network and connect everything to that. We have ordered this [router recommended by the spec page](https://www.tp-link.com/nl/home-networking/wifi-router/archer-c7/) and when we connected everything to this network it worked way better. For this project this router will do the job quite well.
 
