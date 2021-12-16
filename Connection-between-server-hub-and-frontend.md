@@ -4,14 +4,13 @@ Give information about the decisions we made and how we are going to use them.
 ## What kind of server do we need?
 
 ### Hardware
-In [How to connect to multiple robots](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-RoboMasters-to-a-single-point) we have learned that the amount of data that will need to be transferred is rather small. Because of this any regular modern laptop or computer is sufficient.
+In [How to connect to multiple robots](https://github.com/HU-ICT-LAB/RobotWars/wiki/Connect-multiple-RoboMasters-to-a-single-point) we have learned that the amount of data that will need to be transferred is rather small. Because of this any regular modern laptop or computer will be sufficient.
 
 ### Software
-Since we just want to send requests and get some information in return an API is the best technology for our goal.
+Since we just want to receive requests and return some information an API is the best technology for our goal.
 
 ## Which technologies can be used?
-
-Since the RoboMasters mainly use Python we will also be using Python for the API. To make our code reachable via API calls we need some sort of framework to be able to do this. [Flask](https://flask.palletsprojects.com/en/2.0.x/) is the go-to framework for this purpose. With Flask you can easily wrap Python functions in API calls.
+We don't need any complex data flow or functionalities so [Flask](https://flask.palletsprojects.com/en/2.0.x/) (the go-to framework for easy-to-setup api's. With Flask you can easily wrap Python functions in API calls.) will be sufficient for our needs.
 
 For example, normal code would look like this:
 ```python
@@ -38,4 +37,4 @@ Ronacher, A. (2021). Welcome to Flask — Flask Documentation (2.0.x). Flask. Ge
 
 
 ## Related issues
-Issues: [#37](../issues/#37), [#12](../issues/#12)
+Issues: [#37](https://github.com/HU-ICT-LAB/RobotWars/issues/37), [#12](https://github.com/HU-ICT-LAB/RobotWars/issues/12)
