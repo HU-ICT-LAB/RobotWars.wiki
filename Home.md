@@ -41,7 +41,7 @@ The RoboMaster will get an extra "brain" to give it a lot of expandability optio
 
 ### NVIDIA Jetson Nano 
 * [Get started on using the NVIDIA Jetson Nano single board compute](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer).
-* [NVIDIA Jetson Nano hardware interface]
+* [NVIDIA Jetson Nano hardware interface](https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#sources).
 * [Powering an NVIDIA Jetson Nano 2GB using a mobile power source](https://github.com/HU-ICT-LAB/RobotWars/wiki/Powering-an-NVIDIA-Jetson-Nano-2GB-using-a-mobile-power-source).
 
 
