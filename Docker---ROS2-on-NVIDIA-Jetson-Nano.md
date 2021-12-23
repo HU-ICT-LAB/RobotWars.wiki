@@ -14,7 +14,9 @@ These containers are not simple virtual environments simulating a whole operatin
 # ROS2 image on Jetson Nano
 
 ## Jetson containers
-The containers we used to run ROS2 programs on a jetson were made by (Dusty-nv](https://github.com/dusty-nv) and can be found in his [repository](https://github.com/dusty-nv/jetson-containers).
+The containers we used to run ROS2 programs on a jetson were made by [Dusty-nv](https://github.com/dusty-nv) and can be found in his [repository](https://github.com/dusty-nv/jetson-containers).
+
+He provides many containers, but you will want to use the latest version. At the time of writing this article, this is `ros:foxy-ros-base-l4t-r32.6.1`
 
 # Bugs and Fixes
 
