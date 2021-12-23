@@ -1,7 +1,8 @@
 This page contains basic hardware and system info for the NVIDIA Jetson Nano.
 
 # Sections
-* [Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer#interfaces)
+* [Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#interfaces)
+* [Sources] ()
 
 # Interfaces
 
