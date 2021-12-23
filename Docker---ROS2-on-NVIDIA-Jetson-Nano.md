@@ -11,12 +11,20 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 These containers are not simple virtual environments simulating a whole operating system. Instead, containers run on your host machine and simulate the infrastructure of an operating system within the boundaries of a container. Therefore any files on the host machine can easily be accessed from a container.
 
+The terms _Docker-container_ and _Docker-image_ might be confusing when unfamiliar with the subject. I found that this [article](https://phoenixnap.com/kb/docker-image-vs-container#ftoc-heading-1) provided a good starting place. But to summarize, images can exist without containers, whereas a container needs to run an image to exist. Therefore, containers are dependent on images and use them to construct a run-time environment and run an application.
+
 # ROS2 image on Jetson Nano
 
 ## Jetson containers
 The containers we used to run ROS2 programs on a jetson were made by [Dusty-nv](https://github.com/dusty-nv) and can be found in his [repository](https://github.com/dusty-nv/jetson-containers).
 
-He provides many containers, but you will want to use the latest version. At the time of writing this article, this is `ros:foxy-ros-base-l4t-r32.6.1`
+He provides many containers, but you will want to use the latest version. 
+At the time of writing, this is `ros:foxy-ros-base-l4t-r32.6.1`
+
+The repository provides a script to run the image, but this won't work for the use-case of this project, as neither the robomaster library as well as the external files can be reached. Therefore a new **Dockerfile** and **shell script** should be created.
+
+## Dockerfile
+A dockerfile is a file containing the building blocks for a docker image. 
 
 # Bugs and Fixes
 
