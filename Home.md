@@ -40,8 +40,8 @@ The RoboMaster will need features like tracking and driving/shooting autonomousl
 The RoboMaster will get an extra "brain" to give it a lot of expandability options. This will also allow us to use the Robot Operating System(ROS). We have also done a lot of research about potential addons and what we can do with the RoboMaster.
 
 ### NVIDIA Jetson Nano 
-* [Get started on using the NVIDIA Jetson Nano single board compute](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer).
-* [NVIDIA Jetson Nano hardware interface](https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#sources).
+* [Get started guide](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer).
+* [Hardware interface](https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#sources).
 * [Powering an NVIDIA Jetson Nano 2GB using a mobile power source](https://github.com/HU-ICT-LAB/RobotWars/wiki/Powering-an-NVIDIA-Jetson-Nano-2GB-using-a-mobile-power-source).
 
 
