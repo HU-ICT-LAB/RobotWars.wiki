@@ -27,7 +27,24 @@ At the time of writing, this is `ros:foxy-ros-base-l4t-r32.6.1`
 The repository provides a script to run the image, but this won't work for the use-case of this project, as neither the robomaster library as well as the external files can be reached. Therefore a new **Dockerfile** and **shell script** should be created.
 
 ## Dockerfile
-A dockerfile is a file containing the building blocks for a docker image. 
+A _Dockerfile_ contains the building blocks to assemble a docker image. It will be used to extend the ROS2 Docker-images created by **Dust-nv* with the `robomaster` python library. 
+
+* Open a terminal in the desired directory and create a file named "Dockerfile". 
+* Add the following line to create a layer from the 'dustynv/ros:foxy-ros-base-l4t-r32.6.1' image 
+```
+# Create a layer from the 'dustynv/ros:foxy-ros-base-l4t-r32.6.1' image
+FROM dustynv/ros:foxy-ros-base-l4t-r32.6.1
+
+# Update the package information from al configured sources
+RUN apt-get -y update
+
+# Install python
+RUN apt-get install -y python
+
+# install the robomaster python-libary
+RUN pip install -y robomaster
+```
+
 
 # Bugs and Fixes
 
