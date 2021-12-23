@@ -2,7 +2,7 @@ This page contains basic hardware and system info for the NVIDIA Jetson Nano.
 
 # Sections
 * [Interfaces](https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#interfaces)
-* [Sources] ()
+* [Sources] (https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#sources)
 
 # Interfaces
 
@@ -114,9 +114,9 @@ Pin | Description
 3 | Tachometer
 4 | PWM (Pulse Width Modulation)
 
-## Sources
+# Sources
 1. NVIDIA. (2020a, October 29). Jetson Nano 2GB Developer Kit. NVIDIA Jetson Nano 2GB Developer Kit. Retrieved November 12, 2021, from https://developer.nvidia.com/embedded/jetson-nano-2gb-developer-kit
 
-## Related issues
+# Related issues
 **Issues:** [#77](../issues/77), [#124](../issues/124)
 
