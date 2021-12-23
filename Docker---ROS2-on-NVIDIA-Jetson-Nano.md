@@ -7,8 +7,14 @@ This page contains info on how to use Docker to run ROS2 images on an NVIDIA Jet
 
 
 # Docker framework
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. Docker provides the ability to package and run an application in a loosely isolated environment called a container. The isolation and security allow you to run many containers simultaneously on a given host. Containers are lightweight and contain everything needed to run the application, so you do not need to rely on what is currently installed on the host. 
+
+These containers are not simple virtual environments simulating a whole operating system. Instead, containers run on your host machine and simulate the infrastructure of an operating system within the boundaries of a container. Therefore any files on the host machine can easily be accessed from a container.
 
 # ROS2 image on Jetson Nano
+
+## Jetson containers
+The containers we used to run ROS2 programs on a jetson were made by (Dusty-nv](https://github.com/dusty-nv) and can be found in his [repository](https://github.com/dusty-nv/jetson-containers).
 
 # Bugs and Fixes
 
