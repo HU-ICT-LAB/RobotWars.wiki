@@ -44,6 +44,35 @@ RUN apt-get install -y python
 # install the robomaster python-libary
 RUN pip install -y robomaster
 ```
+ 
+* Open a terminal in the same directory as the Dockerfile and run the following command to build an image named "jetson/ROS2_robomaster"
+```
+sudo docker build -t jetson/ROS2_robomaster .
+```
+
+* Create a .sh shellscript and add the following lines. When executed, the script will run the ROS2 image with the provided directory. 
+```
+#!/usr/bin/env bash
+
+#Store the name of the docker image to run
+CONTAINER_IMAGE = "jetson/ROS2_robomaster"
+
+# Give docker root user X11 permissions
+sudo xhost +si:localuser:root
+
+# enable SSH X11 forwarding inside container (https://stackoverflow.com/q/48235040)
+XAUTH=/tmp/.docker.xauth
+xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
+chmod 777 $XAUTH
+
+# run the container (Change the {LOCAL DIRECTORY} placeholder with the absolut path of the directory on your machine you want to be able to access from the _/mnt_ folder inside the docker bash environment)
+sudo docker run --runtime nvidia -it --rm --network host -e DISPLAY=$DISPLAY \
+    -v /tmp/.X11-unix/:/tmp/.X11-unix \
+    -v $XAUTH:$XAUTH -e XAUTHORITY=$XAUTH \
+    -v {LOCAL DIRECTORY}:/mnt \
+    $CONTAINER_IMAGE
+```
+
 
 
 # Bugs and Fixes
