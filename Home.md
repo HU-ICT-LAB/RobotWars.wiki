@@ -38,14 +38,20 @@ The RoboMaster will need features like tracking and driving/shooting autonomousl
 
 ## RoboMaster Expandability _(work in progress*)_
 The RoboMaster will get an extra "brain" to give it a lot of expandability options. This will also allow us to use the Robot Operating System(ROS). We have also done a lot of research about potential addons and what we can do with the RoboMaster.
-* Learn about the basics of the RoboMaster's parts [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview) and [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details).
-* [Robot Operating System(ROS)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Operating-System(ROS)).
+
+### NVIDIA Jetson Nano 
 * [Get started on using the NVIDIA Jetson Nano single board compute](https://github.com/HU-ICT-LAB/RobotWars/wiki/Get-started-on-using-the-NVIDIA-Jetson-Nano-single-board-computer).
+* [NVIDIA Jetson Nano hardware interface]
 * [Powering an NVIDIA Jetson Nano 2GB using a mobile power source](https://github.com/HU-ICT-LAB/RobotWars/wiki/Powering-an-NVIDIA-Jetson-Nano-2GB-using-a-mobile-power-source).
+
+
+### Other 
 * [Guide on installing and testing the ROS2 framework on a microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/Guide-on-installing-and-testing-the-ROS2-framework-on-a-microcontroller).
 * [Controlling the RoboMaster with an External Microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/Controlling-the-RoboMaster-with-an-External-Microcontroller).
 * [Reading Camera Input from RoboMaster S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Reading-Camera-Input-from-RoboMaster-S1).
 * [RoboMaster S1 movement capabilities.](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-S1-movement-capabilities.).
+* Learn about the basics of the RoboMaster's parts [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview) and [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details).
+* [Robot Operating System(ROS)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Operating-System(ROS)).
 
 
 ## Stakeholders
