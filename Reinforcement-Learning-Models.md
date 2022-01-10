@@ -24,17 +24,22 @@ The models we have researched are:
 Policy Gradient tries to maximize the expected reward of the policy using gradient decent.
 
 ### Actor Critic
-Actor critic
+Actor critic exist out of 2 networks: The actor and the critic. The actor will decide the action that the agent needs to take, while the critc informs the actor if this was a good action or not.
 
-### Soft Actor Critic
+### Soft Actor Critic(SAC)
+The algorithm is based on a maximum entropy RL where the objective is to find the optimal policy that maximises the expected long term reward and long term entropy (medium, 2020, D. Karunakaran).
 
 # Conclusion
+Like stated previously in on this based. The type of model we need is Model-Free and mostly the Policy Optimiztion branch, because the robot react to its environment and the states are continious. From the multiple models of this branch, we have chosen the Soft-Actor-Critic model. This model is the most suited for or project because; SAC is defined for RL tasks involving continuous actions(towardsdatascience, 2019, V. Kumar). The way we work with the robot is by continuously changing the speed of the wheels and rotating parts to control the robot, which is what SAC is made for. 
 
 ## Sources
 1. I. (2018, October 29). What is Model-Based Reinforcement Learning? - the integrate.ai blog. Medium. Retrieved December 16, 2021, from https://medium.com/the-official-integrate-ai-blog/understanding-reinforcement-learning-93d4e34e5698
 2. Ai, S. (2021, December 7). Reinforcement Learning algorithms — an intuitive overview. Medium. Retrieved December 16, 2021, from https://smartlabai.medium.com/reinforcement-learning-algorithms-an-intuitive-overview-904e2dff5bbc
 3. What is the relation between Q-learning and policy gradients methods? (2018, April 28). Artificial Intelligence Stack Exchange. Retrieved December 16, 2021, from https://ai.stackexchange.com/questions/6196/what-is-the-relation-between-q-learning-and-policy-gradients-methods/6199
 4. Kapoor, S. (2018, June 21). Policy Gradients in a Nutshell - Towards Data Science. Medium. Retrieved December 23, 2021, from https://towardsdatascience.com/policy-gradients-in-a-nutshell-8b72f9743c5d
+5. Karunakaran, D. (2021, December 16). The Actor-Critic Reinforcement Learning algorithm - Intro to Artificial Intelligence. Medium. Retrieved January 10, 2022, from https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14
+6. V.Kumar, V. (2021, December 7). Soft Actor-Critic Demystified - Towards Data Science. Medium. Retrieved January 10, 2022, from https://towardsdatascience.com/soft-actor-critic-demystified-b8427df61665
+7. Karunakaran, D. (2021b, December 22). Soft Actor-Critic Reinforcement Learning algorithm - Intro to Artificial Intelligence. Medium. Retrieved January 10, 2022, from https://medium.com/intro-to-artificial-intelligence/soft-actor-critic-reinforcement-learning-algorithm-1934a2c3087f
 
 ## Related issues
 **Issues:** [#112](../issues/112)
