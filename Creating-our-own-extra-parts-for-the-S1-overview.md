@@ -2,6 +2,8 @@ We needed to create a place on the S1 to mount a Jetson, power it and a place fo
 
 # 3D Printed parts
 
+To create 3D printable parts, you will need to create a object file that contains the parts that you would like to print. We used Fusion 360 to create STL files that can be used for slicer software so we can 3D print it. There are alternatives for Fusion 360 but this program is free to use for students and is designed for engineering problems which suited our case.
+
 ## Back mount for the Jetson Case
 
 ![](https://cdn.thingiverse.com/assets/e3/ae/0d/33/2a/featured_preview_back_mount_jetson_v3.png)
@@ -26,7 +28,9 @@ We needed to create a place on the S1 to mount a Jetson, power it and a place fo
 
 ![](https://cdn.thingiverse.com/assets/74/71/18/be/0e/featured_preview_protector_jetson_right_v2.png)
 
-# Lasercuted parts 
+# Laser cut parts 
+
+We have designed some parts for the S1 to be laser cut. We chose to do this because it is faster and sometimes stronger material then 3D prints. To create design that can be laser cut, you need to know what the software chain is for the laser cutter. The laser cutter at our school was designed for the graphical approach using the adobe software. We used a combination of drawing a DWG files where the exact measures are saved in for the cutting edges and Adobe illustrator, to create files that can be used for the laser cutter. We recommend if you want to learn how to create these files, that you request help from someone that has done it before to save time.
 
 ## Battery mount for the S1
 
