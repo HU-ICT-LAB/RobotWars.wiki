@@ -23,3 +23,21 @@
 ### Right side
 
 ![](https://cdn.thingiverse.com/assets/74/71/18/be/0e/featured_preview_protector_jetson_right_v2.png)
+
+# Lasercuted parts 
+
+## Battery mount for the S1
+
+![](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/development/wiki_pictures/battery_mount_S1.jpg)
+
+## Front sensor mount for the S1
+
+![](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/development/wiki_pictures/front_laser_mount_with_3d_print_mount.jpg)
+
+## On Jetson Sensor mount
+
+![](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/development/wiki_pictures/jetson_sensor_mount.jpg)
+
+## Lidar mount for the S1
+
+![](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/development/wiki_pictures/lidar_front_mount.jpg)
