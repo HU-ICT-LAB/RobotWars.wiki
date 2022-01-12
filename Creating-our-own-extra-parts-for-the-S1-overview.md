@@ -47,3 +47,10 @@ We have designed some parts for the S1 to be laser cut. We chose to do this beca
 ## Lidar mount for the S1
 
 ![](https://raw.githubusercontent.com/HU-ICT-LAB/RobotWars/development/wiki_pictures/lidar_front_mount.jpg)
+
+# Sources:
+1. D. (n.d.). RoboMaster-SDK. GitHub. Retrieved October 22, 2021, from https://github.com/dji-sdk/RoboMaster-SDK
+2. MakerspaceCMD. (2022). Facebook. Retrieved 12 January 2022, from https://www.facebook.com/MakerspaceCMD
+
+## Related issues
+**Issues:** [#25](../issues/164)
