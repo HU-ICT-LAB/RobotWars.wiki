@@ -1,3 +1,5 @@
+We needed to create a place on the S1 to mount a Jetson, power it and a place for the Lidar. We opted replacing a few chassis parts of the original S1 to get extra mounting points on the S1. Most parts are manufactured by the Makerspace at the Hu but al parts are designed within the group. Take note that these are early design to test if things work and most parts could definitely be improved for further use cases.
+
 # 3D Printed parts
 
 ## Back mount for the Jetson Case
