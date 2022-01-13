@@ -1,5 +1,3 @@
-Issues: [#91](../issues/91)
-
 # Experience to Policy Framework
 
 In order to facilitate the development of policies from the experience database, a proper workflow - facilitated by a framework - must be realised.
@@ -65,6 +63,9 @@ def send_policy():
 
 The implementation of the pseudocode may change in future user stories.
 
-## APA
+## Sources
 
 [1]: Gur, Y., Yang, D., Stalschus, F., & Reinwald, B. (2021). Adaptive Multi-Model Reinforcement Learning for Online Database Tuning. In EDBT (pp. 439-444).
+
+# Related Issues
+Issues: [#91](../issues/91)
