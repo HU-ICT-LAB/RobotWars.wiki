@@ -21,14 +21,16 @@ React looks alot like OpenWC since it also is component-based. React is a lot qu
 Since React is the quickest in realising all of our needs and our software developer has the most experience with this technology, this will be our pick.
 
 ## The Webapp 
-We need a simple menu where we can control all of the api calls such as starting and stopping the robots.
+We would need a few simple pages where you can find information of robots, games and where you can create games. We have also added a place for live camera feed of a robot but that will probably not be implemented in this project.
 
-### WireFrame 
-![Wireframe of the webapp](https://github.com/HU-ICT-LAB/RobotWars/blob/bba60ab2a179f0949e66d5d19015786d26b1ee9b/wiki_pictures/WireFrame%20WebApp.png)
+### WireFrame of the home page
+![Wireframe of the home/robot information page](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/frontend_home.png)
 
-For a later version we would also like to add live camera feed to the webapp. It would be a very simple page:
+### WireFrame of the create game page
+![Wireframe of the home/robot information page](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/frontend_create_game.png)
 
-![Wireframe of webapp camera feed](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/wireframe_webapp_camera_feed.png)
+### WireFrame of the game overview page
+![Wireframe of the home/robot information page](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/frontend_game_overview.png)
 
 ## Sources
 Allmer, T., Den Bakker, L., Johnson, W., Powers, B., & Schilp, P. (2021). open-wc. Open Web Components. Consulted on 5 november 2021, from https://open-wc.org/
