@@ -12,7 +12,7 @@ To get a good idea of this idea: We would have the server, robomaster with a jet
 ## Implementation
 Like discussed before we're running an api on every jetson of every robomaster, the server can send requests to each and every robomaster to retrieve any information or perform actions on the jetson. The jetson can send information to the database and it can retrieve policies when it needs a new one.
 
-![visually explained connection between server and robomaster](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/server_robomaster_connection.png]
+![visually explained connection between server and robomaster](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/server_robomaster_connection.png)
 
 ## Sources
 Aymeric Augustin and contributors. (2021). websockets. Websockets. Geraadpleegd op 5 november 2021, van https://websockets.readthedocs.io/en/stable/
