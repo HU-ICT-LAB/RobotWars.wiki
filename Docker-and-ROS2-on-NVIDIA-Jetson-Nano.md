@@ -48,7 +48,9 @@ RUN sudo pip3 install --upgrade pip
 RUN python3 -m pip install robomaster
 ```
  
-* Open a terminal in the same directory as the Dockerfile and run the following command to build an image named "jetson/ROS2_robomaster"
+
+## Running the Docker image using a shellscript
+* Open a terminal in the same directory as the previously created Dockerfile and run the following command to build an image named "jetson/ROS2_robomaster"
 ```
 sudo docker build -t jetson/ROS2_robomaster .
 ```
@@ -70,29 +72,39 @@ xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 chmod 777 $XAUTH
 
 # run the container (make sure to specify the WS_DIRECTORY with the absolute path of the directory on your machine you want to be able to access from the _/mnt_ folder inside the docker bash environment)
-sudo docker run --runtime nvidia -it --rm --network host -e DISPLAY=$DISPLAY \
+sudo docker run --privileged --runtime nvidia -it --rm --network host -e DISPLAY=$DISPLAY \
     -v /tmp/.X11-unix/:/tmp/.X11-unix \
     -v $XAUTH:$XAUTH -e XAUTHORITY=$XAUTH \
     -v $WS_DIRECTORY:/mnt \
     $CONTAINER_IMAGE
 ```
 
+## Running ROS2 and packages within the image
+This section assumes you've created a package (or are using previously created packages) with internal nodes and configured the packages by altering their 'package.xml' and 'setup.py' files. If not, we strongly advise to follow these tutorials on the official ROS2 docs:
+* [Creating a workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html)
+* [Creating your first package](https://docs.ros.org/en/foxy/Tutorials/Creating-Your-First-ROS2-Package.html)
+* [Writing a simple publisher and subscriber (Python)](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html) or [Writing a simple publisher and subscriber (C++)](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Cpp-Service-And-Client.html)
+
+
 
 
 # Bugs and Fixes
 
 ## Docker newest upgrade issue
-**Beschrijving:** Nadat wij voor het eerst de Jetson hadden geinitializeerd kwamen wij tegen het probleem aan dat nieuwe containers niet konden worden aangemaakt. De error message was:
+**Description:** We were halted by this problem after first initializing the jetson, which was unable to create new containers/images due to the error message:
 ```
 docker: Error response from daemon: failed to create shim: OCI runtime create failed: container_linux.go:380: starting container process caused: error adding seccomp filter rule for syscall
 
 clone3: permission denied: unknown.
 ```
 
-**Fix:** Na lang zoeken bracht deze [comment](https://github.com/dusty-nv/jetson-containers/issues/108#issuecomment-962597353) op een [github issue](https://github.com/dusty-nv/jetson-containers/issues/108) de oplossing. Basicly moet je downgraded naar een oudere versie van Docker.
+**Fix:** After a lot of searching we stumbled upon the following [comment](https://github.com/dusty-nv/jetson-containers/issues/108#issuecomment-962597353) on this [github issue](https://github.com/dusty-nv/jetson-containers/issues/108). The fix is to downgrade Docker to a previous version.  
  
 
+## No USB devices detected within Docker image
+**Description:** You might come upon the problem that no USB devices can be accessed while testing packages and nodes within the Docker image using a controller/keyboard might. This is due to the fact that the Docker container is it's own little universe.
 
+**Fix:** The fix is to add the USB addressed to the "docker run" command with the '--device' tag (The docker run command is called within the previously created .sh shellscript). Info can be found in the following [thread](https://stackoverflow.com/questions/24225647/docker-a-way-to-give-access-to-a-host-usb-or-serial-device) 
 
 # Related issues
 **Issues:** [#76](../issues/76), [#124](../issues/124)
