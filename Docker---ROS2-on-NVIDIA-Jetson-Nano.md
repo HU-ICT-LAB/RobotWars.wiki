@@ -77,5 +77,18 @@ sudo docker run --runtime nvidia -it --rm --network host -e DISPLAY=$DISPLAY \
 
 # Bugs and Fixes
 
-## Related issues
+## Docker newest upgrade issue
+**Beschrijving:** Nadat wij voor het eerst de Jetson hadden geinitializeerd kwamen wij tegen het probleem aan dat nieuwe containers niet konden worden aangemaakt. De error message was:
+```
+docker: Error response from daemon: failed to create shim: OCI runtime create failed: container_linux.go:380: starting container process caused: error adding seccomp filter rule for syscall
+
+clone3: permission denied: unknown.
+```
+
+**Fix:** Na lang zoeken bracht deze [comment](https://github.com/dusty-nv/jetson-containers/issues/108#issuecomment-962597353) op een [github issue](https://github.com/dusty-nv/jetson-containers/issues/108) de oplossing. Basicly moet je downgraded naar een oudere versie van Docker.
+ 
+
+
+
+# Related issues
 **Issues:** [#76](../issues/76), [#124](../issues/124)
