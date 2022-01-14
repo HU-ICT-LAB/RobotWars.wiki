@@ -9,9 +9,10 @@ Now we're back at the beginning with websockets. We've made and used some demo's
 
 To get a good idea of this idea: We would have the server, robomaster with a jetson brain and the database. To be able to let the AI Robomasters play autonomously it would need to have an policy file, the jetson would make a request to the database and retreive the policy file it needs. To be able to get information from the robomaster we would make requests from the server to the jetson's api. If this idea is fully worked out it would be very loose coupled. 
 
-## Code examples
+## Implementation
+Like discussed before we're running an api on every jetson of every robomaster, the server can send requests to each and every robomaster to retrieve any information or perform actions on the jetson. The jetson can send information to the database and it can retrieve policies when it needs a new one.
 
-work in progress
+![visually explained connection between server and robomaster](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/server_robomaster_connection.png]
 
 ## Sources
 Aymeric Augustin and contributors. (2021). websockets. Websockets. Geraadpleegd op 5 november 2021, van https://websockets.readthedocs.io/en/stable/
