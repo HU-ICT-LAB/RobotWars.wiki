@@ -39,10 +39,13 @@ FROM dustynv/ros:foxy-ros-base-l4t-r32.6.1
 RUN apt-get -y update
 
 # Install python
-RUN apt-get install -y python
+RUN apt-get install -y python3
+
+#Upgrade pip3
+RUN sudo pip3 install --upgrade pip
 
 # install the robomaster python-libary
-RUN pip install -y robomaster
+RUN python3 -m pip install robomaster
 ```
  
 * Open a terminal in the same directory as the Dockerfile and run the following command to build an image named "jetson/ROS2_robomaster"
@@ -55,7 +58,8 @@ sudo docker build -t jetson/ROS2_robomaster .
 #!/usr/bin/env bash
 
 #Store the name of the docker image to run
-CONTAINER_IMAGE = "jetson/ROS2_robomaster"
+CONTAINER_IMAGE = "jetson/ros2"
+WS_DIRECTORY = "INSERT WORKSPACE DIRECTORY"
 
 # Give docker root user X11 permissions
 sudo xhost +si:localuser:root
@@ -65,11 +69,11 @@ XAUTH=/tmp/.docker.xauth
 xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 chmod 777 $XAUTH
 
-# run the container (Change the {LOCAL DIRECTORY} placeholder with the absolut path of the directory on your machine you want to be able to access from the _/mnt_ folder inside the docker bash environment)
+# run the container (make sure to specify the WS_DIRECTORY with the absolute path of the directory on your machine you want to be able to access from the _/mnt_ folder inside the docker bash environment)
 sudo docker run --runtime nvidia -it --rm --network host -e DISPLAY=$DISPLAY \
     -v /tmp/.X11-unix/:/tmp/.X11-unix \
     -v $XAUTH:$XAUTH -e XAUTHORITY=$XAUTH \
-    -v {LOCAL DIRECTORY}:/mnt \
+    -v $WS_DIRECTORY:/mnt \
     $CONTAINER_IMAGE
 ```
 
