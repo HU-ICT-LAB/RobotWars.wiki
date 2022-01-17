@@ -11,5 +11,7 @@ In order to make SAC work in a real training environment, we need to make an alt
 # Literature
 
 [1] https://stable-baselines3.readthedocs.io/en/master/index.html
+
 [2] https://stable-baselines3.readthedocs.io/en/master/_modules/stable_baselines3/common/off_policy_algorithm.html#OffPolicyAlgorithm
+
 [3] https://www.agilest.org/devops/test-driven-development/
