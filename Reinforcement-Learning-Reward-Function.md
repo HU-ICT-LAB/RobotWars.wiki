@@ -4,6 +4,10 @@ Within reinforcement learning, environments which the agent is trained in utiliz
 
 # The solution
 
+Several sources point out that there is no strict requirement for a reward function[1][2], other than rating if the action of a agent is beneficial or not, however; it is generally advised to fine-tune the rewards from a reward function based on what the agent does in a environment. As such, the reward function and events described here may change in future iterations.
+
+## Version 1
+
 We currently have the following data:
 
 - Event data [Robot being hit, Robot shooting another robot, general game events]
@@ -15,7 +19,7 @@ The current events that are possible to be used are:
 
 - Robot getting hit [determined from event data]
 - Robot hitting another robot succesfully [determined by event and robot data]
-- Robot shooting [determined from robot data]
+- Robot shooting while missing [determined by event and robot data]
 
 Each event should be judged as follows respectively, including a short argumentation;
 
@@ -23,4 +27,10 @@ Each event should be judged as follows respectively, including a short argumenta
 - +10, succesfully hitting a robot should be rewarded, as it is one of the goals of having an autonomous robot.
 - -1, we want the robot to shoot as little as possible, as it makes little sense.
 
-Future revisions of this reward function may also include movement related rewards
+Future revisions of this reward function may also include movement related rewards.
+
+# Literature
+
+[1] https://stats.stackexchange.com/questions/189067/how-to-make-a-reward-function-in-reinforcement-learning
+
+[2] https://www.linkedin.com/pulse/samples-reward-functions-aws-deepracer-bahman-javadi
