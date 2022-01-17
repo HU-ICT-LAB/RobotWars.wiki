@@ -1,0 +1,26 @@
+# The problem
+
+Within reinforcement learning, environments which the agent is trained in utilize a reward function in order to provide feedback on an agent's actions. In our context however, we only ever have robot and event data on a given time step. While processing this data into a suitable format (e.g. state, action, nextstate, done), we must have a method to rate the resulting format in order to add the reward onto the format.
+
+# The solution
+
+We currently have the following data:
+
+- Event data [Robot being hit, Robot shooting another robot, general game events]
+- Robot data [Orientation, shooting, camera feed, etc.]
+
+One proposition for the reward function would be to use the data (state) from the current and next timestep (nextstate) in order to generate a reward for the format. As there are multiple environment influences (e.g. a robot attacking another), we also need to be careful with assigning the rewards for each event.
+
+The current events that are possible to be used are:
+
+- Robot getting hit [determined from event data]
+- Robot hitting another robot succesfully [determined by event and robot data]
+- Robot shooting [determined from robot data]
+
+Each event should be judged as follows respectively, including a short argumentation;
+
+- 0, while it is tempting to assign a negative value to a robot as a reward upon being hit, this may be counteractive as it could be detrimental to the other rewards.
+- +10, succesfully hitting a robot should be rewarded, as it is one of the goals of having an autonomous robot.
+- -1, we want the robot to shoot as little as possible, as it makes little sense.
+
+Future revisions of this reward function may also include movement related rewards
