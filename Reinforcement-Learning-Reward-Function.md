@@ -23,7 +23,7 @@ The current events that are possible to be used are:
 
 Each event should be judged as follows respectively, including a short argumentation;
 
-- 0, while it is tempting to assign a negative value to a robot as a reward upon being hit, this may be counteractive as it could be detrimental to the other rewards.
+- -10, the robot must be taught to evade gunfire from enemy robots.
 - +10, succesfully hitting a robot should be rewarded, as it is one of the goals of having an autonomous robot.
 - -1, we want the robot to shoot as little as possible, as it makes little sense.
 
