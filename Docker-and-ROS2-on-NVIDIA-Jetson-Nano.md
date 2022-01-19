@@ -72,11 +72,17 @@ xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 chmod 777 $XAUTH
 
 # run the container (make sure to specify the WS_DIRECTORY with the absolute path of the directory on your machine you want to be able to access from the _/mnt_ folder inside the docker bash environment)
-sudo docker run --privileged --runtime nvidia -it --rm --network host -e DISPLAY=$DISPLAY \
+# The command below also passes the /dev/input/ directory containing the controller we used. Change this to the directory of your controller
+# if it doesnt show up within the run image. Furthermore, the /dev/bus/usb/ passing is required in order to communicate 
+# with the S1-robomaster when connected with USB. 
+sudo docker run -i -t --privileged --runtime nvidia --rm --network host -e DISPLAY=$DISPLAY \
+    -v /dev/bus/usb:/dev/bus/usb \
+    -v /dev/input/:/dev/input/ \
     -v /tmp/.X11-unix/:/tmp/.X11-unix \
     -v $XAUTH:$XAUTH -e XAUTHORITY=$XAUTH \
     -v $WS_DIRECTORY:/mnt \
     $CONTAINER_IMAGE
+
 ```
 
 ## Running ROS2 and packages within the image
