@@ -21,7 +21,7 @@ React looks alot like OpenWC since it also is component-based. React is a lot qu
 Since React is the quickest in realising all of our needs and our software developer has the most experience with this technology, this will be our pick.
 
 ## The Webapp 
-We would need a few simple pages where you can find information of robots, games and where you can create games. We have also added a place for live camera feed of a robot but that will probably not be implemented in this project.
+We would need a few simple pages where you can find information of robots, games and where you can create games. We have also added a place for live camera feed of an ongoing game(if ip is configured correctly).
 
 ### WireFrame of the home page
 ![Wireframe of the home/robot information page](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/frontend_home.png)
