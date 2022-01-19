@@ -50,9 +50,9 @@ RUN python3 -m pip install robomaster
  
 
 ## Running the Docker image using a shellscript
-* Open a terminal in the same directory as the previously created Dockerfile and run the following command to build an image named "jetson/ROS2_robomaster"
+* Open a terminal in the same directory as the previously created Dockerfile and run the following command to build an image named "jetson/ros2_robomaster"
 ```
-sudo docker build -t jetson/ROS2_robomaster .
+sudo docker build -t jetson/ros2_robomaster .
 ```
 
 * Create a .sh shellscript and add the following lines. When executed, the script will run the ROS2 image with the provided directory. 
@@ -60,7 +60,7 @@ sudo docker build -t jetson/ROS2_robomaster .
 #!/usr/bin/env bash
 
 #Store the name of the docker image to run
-CONTAINER_IMAGE = "jetson/ros2"
+CONTAINER_IMAGE = "jetson/ros2_robomaster"
 WS_DIRECTORY = "INSERT WORKSPACE DIRECTORY"
 
 # Give docker root user X11 permissions
