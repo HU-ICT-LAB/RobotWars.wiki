@@ -32,6 +32,10 @@ We would need a few simple pages where you can find information of robots, games
 ### WireFrame of the game overview page
 ![Wireframe of the home/robot information page](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/frontend_game_overview.png)
 
+## Usage of the camera feed
+You need to download droidcam on your mobile device. After you did that you need to go to the game overview page and fill in the lowest ip adress / link. (http://192.168.178.11:4747/video) in the image below.
+![droidcam](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/droidcam.png)
+
 ## Sources
 Allmer, T., Den Bakker, L., Johnson, W., Powers, B., & Schilp, P. (2021). open-wc. Open Web Components. Consulted on 5 november 2021, from https://open-wc.org/
 
