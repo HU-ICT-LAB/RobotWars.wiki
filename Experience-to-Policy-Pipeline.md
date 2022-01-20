@@ -1,15 +1,21 @@
 # Experience to Policy Framework
 
-In order to facilitate the development of policies from the experience database, a proper workflow - facilitated by a framework - must be realised.
+In order to facilitate the development of policies from the experience database, a proper pipeline - facilitated by a framework - must be realised.
 
-In a literature search, we found a [paper](https://openproceedings.org/2021/conf/edbt/p264.pdf)[1] that went in depth about a possible reinforcement learing workflow. We took several elements from this research - in particular the prioritised replay buffer - for use in our own version of the workflow. It has been processed into a diagram and is visible below.
+In a literature search, we found a [paper](https://openproceedings.org/2021/conf/edbt/p264.pdf)[1] that went in depth about a possible reinforcement learing pipeline. We took several elements from this research - in particular the prioritised replay buffer - for use in our own version of the pipeline. It has been processed into a diagram and is visible below.
 
+### VERSION 1:
 [[https://github.com/HU-ICT-LAB/RobotWars/blob/feature/91-workflow/wiki_pictures/workflow_diagram.png]]
 
-With the workflow realised, a set of conceptual pseudocode was written to realize the framework which will power the workflow.
+Later on during the project, we opted to use Stable Baselines 3 in order to obtain useful classes (namely for the chosen algorithm, SAC), and other functionality which allowed us to initiate the pipelinemore easily. The Diagram has been updated accordingly and is visible below.
+
+### VERSION 2:
+[[https://github.com/HU-ICT-LAB/RobotWars/blob/feature/91-workflow/wiki_pictures/pipeline_diagram_v2.png]]
+
+With the pipeline realised, a set of conceptual pseudocode was written to realize the framework which will power the pipeline.
 
 ```
-Pseudocode Training Workflow
+Pseudocode Training Pipeline
 
 # AI-Hub functions
 
