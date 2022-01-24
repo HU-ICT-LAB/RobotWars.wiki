@@ -60,7 +60,8 @@ The RoboMaster will get an extra "brain" to give it a lot of expandability optio
 * Learn about the basics of the RoboMaster's parts [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/Hardware-Interface-Overview) and [here](https://github.com/HU-ICT-LAB/RobotWars/wiki/S1---Hardware-Details).
 * [Robot Operating System(ROS)](https://github.com/HU-ICT-LAB/RobotWars/wiki/Robot-Operating-System(ROS)).
 
-
+### New Robot Parts
+* [Creating Robot Parts](https://github.com/HU-ICT-LAB/RobotWars/wiki/Creating-our-own-extra-parts-for-the-S1-overview)
 ## Stakeholders
 [Stakeholders analysis](https://github.com/HU-ICT-LAB/RobotWars/wiki/Stakeholders-analysis).
 
