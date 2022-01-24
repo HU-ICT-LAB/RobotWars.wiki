@@ -8,10 +8,10 @@ It does however come with some challenges specific to our context; for example, 
 
 In order to make SAC work in a real training environment, we need to make an altered version of the base algorithm class which does not use the `collect_rollouts()` method but instead utilizes the built-in `_store_transitions()` method in order to succesfully access and write to the replay buffer. This will be followed upon in a future user story, in which we apply a Test Driven Development[3] approach to solving the problem.
 
-# Literature
+# Sources
 
-[1] https://stable-baselines3.readthedocs.io/en/master/index.html
+[1] Stable-Baselines3 Docs - Reliable Reinforcement Learning Implementations — Stable Baselines3 1.4.1a0 documentation. (n.d.). Stable Baselines3. Retrieved January 24, 2022, from https://stable-baselines3.readthedocs.io/en/master/index.html
 
-[2] https://stable-baselines3.readthedocs.io/en/master/_modules/stable_baselines3/common/off_policy_algorithm.html#OffPolicyAlgorithm
+[2] Stable-Baselines3 Docs - Reliable Reinforcement Learning Implementations — Stable Baselines3 1.4.1a0 documentation. (n.d.). Stable Baselines3. Retrieved January 24, 2022, from off_policy_algorithm.html
 
-[3] https://www.agilest.org/devops/test-driven-development/
+[3] What is Test Driven Development (TDD)? How to approach TDD. (2019, August 19). Agilest®. Retrieved January 24, 2022, from https://www.agilest.org/devops/test-driven-development/
