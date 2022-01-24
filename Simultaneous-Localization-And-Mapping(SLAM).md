@@ -11,11 +11,6 @@ this makes a loop of all the gathered information. You let the robot do the mapp
 
 ![closing the loop](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/slam_closing_loop.gif)
 
-# Applying SLAM to the Robot
-
-
-## **TODO...**
-
 # Sources:
 1. mathworks. (n.d.). What is Slam. Retrieved August 30, 2021, from https://nl.mathworks.com/discovery/slam.html
 2. MATLAB. (2020, August 5). Autonomous Navigation. YouTube. Retrieved October 30, 2021, from https://www.youtube.com/playlist?list=PLn8PRpmsu08rLRGrnF-S6TyGrmcA2X7kg
