@@ -33,7 +33,7 @@ So let's say we have an app running on a mobile device that is connected to the 
 ![](https://i.ibb.co/17cmQNv/network-steps.png) 
 
 ## Sources
-Ronacher, A. (2021). Welcome to Flask — Flask Documentation (2.0.x). Flask. Geraadpleegd op 17 november 2021, van https://flask.palletsprojects.com/en/2.0.x/
+Ronacher, A. (2021). Welcome to Flask — Flask Documentation (2.0.x). Flask. Retrieved 17 November 2021, from https://flask.palletsprojects.com/en/2.0.x/
 
 
 ## Related issues
