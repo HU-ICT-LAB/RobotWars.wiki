@@ -29,8 +29,8 @@ Each event should be judged as follows respectively, including a short argumenta
 
 Future revisions of this reward function may also include movement related rewards.
 
-# Literature
+# Sources
 
-[1] https://stats.stackexchange.com/questions/189067/how-to-make-a-reward-function-in-reinforcement-learning
+[1] How to make a reward function in reinforcement learning? (2016, January 3). Cross Validated. Retrieved January 24, 2022, from https://stats.stackexchange.com/questions/189067/how-to-make-a-reward-function-in-reinforcement-learning
 
-[2] https://www.linkedin.com/pulse/samples-reward-functions-aws-deepracer-bahman-javadi
+[2] Samples of Reward Functions for AWS DeepRacer. (2022, January 13). Linkedin. Retrieved January 24, 2022, from https://www.linkedin.com/pulse/samples-reward-functions-aws-deepracer-bahman-javadi
