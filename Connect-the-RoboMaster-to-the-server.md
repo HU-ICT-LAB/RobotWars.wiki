@@ -15,7 +15,7 @@ Like discussed before we're running an api on every jetson of every robomaster, 
 ![visually explained connection between server and robomaster](https://github.com/HU-ICT-LAB/RobotWars/blob/development/wiki_pictures/server_robomaster_connection.png)
 
 ## Sources
-Aymeric Augustin and contributors. (2021). websockets. Websockets. Geraadpleegd op 5 november 2021, van https://websockets.readthedocs.io/en/stable/
+Aymeric Augustin and contributors. (2021). websockets. Websockets. Retrieved 5 November 2021, from https://websockets.readthedocs.io/en/stable/
 
 ## Related Issues
 Issues: [#60](../issues/60)
