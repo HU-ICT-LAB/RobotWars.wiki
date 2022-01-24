@@ -22,7 +22,7 @@ According to the RoboMasters' specs the video bitrate is 6Mbps, this will be the
 ![Robomasters, laptop and mobile phone connected router](https://github.com/HU-ICT-LAB/RobotWars/blob/main/wiki_pictures/Router-and-robomasters-and-devices.png?raw=true)
 
 ## Sources
-DJI. (2021). RoboMaster S1 - Specificaties - DJI. DJI RoboMaster S1 Specifications. Geraadpleegd op 5 november 2021, van https://www.dji.com/robomaster-s1/specs
+RoboMaster S1 - Specifications - DJI. (n.d.). DJI Official. Retrieved November 5, 2021, from https://www.dji.com/robomaster-s1/specs
 
 ## Related issues
 **Issues:** [#4](../issues/4) & [#34](../issues/34)
