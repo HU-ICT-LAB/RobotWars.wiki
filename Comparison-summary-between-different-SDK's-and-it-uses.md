@@ -40,5 +40,13 @@ We had found another python api framework made by a community member that looked
 | Has pre-made programs | Maintained by only 1 person|
 | Framework has nice to have features| 1 version outdated  |
 
+# Sources:
+
+Introduction to the Plaintext SDK — RoboMaster Developer Guide documentation. (2021). Robomaster-Dev.Readthedocs.Io. Retrieved 26 January 2022, from https://robomaster-dev.readthedocs.io/en/latest/text_sdk/intro.html
+
+Getting Started with RoboMaster SDK - Basics — RoboMaster Developer Guide documentation. (2021). Robomaster-Dev.Readthedocs.Io. Retrieved 26 January 2022, from https://robomaster-dev.readthedocs.io/en/latest/python_sdk/beginner.html
+
+N. (2020). GitHub - nanmu42/robomasterpy: DJI RoboMaster Python SDK and programing framework | 大疆机甲大师的Python SDK和编程框架. GitHub. Retrieved 26 January 2022, from https://github.com/nanmu42/robomasterpy
+
 # Related Issues
 Issues: [#49](../issues/#49)
