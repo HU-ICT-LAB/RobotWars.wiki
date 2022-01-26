@@ -12,6 +12,7 @@ You can also use the pages tab in the top-right corner to view all of the pages.
 When the robots are completely stock they can only be controlled by the app made by DJI. You can do some programming in this app but for the goal of this project this is not enough. We need to modify the RoboMasters' software to get in full control of the RoboMaster. 
 * [Enabling the API on S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1).
 * [Comparison summary between different SDK's and its uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-different-SDK's-and-it-uses)
+* [RoboMasterPy Framework SDK](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMasterPy-Framework-SDK)
 
 ## Connectivity
 There are two ways of connecting the RoboMaster, you can connect directly via the app or you can use a network. If we want to use multiple robots at the same time we will need to set up a network.
@@ -62,8 +63,13 @@ The RoboMaster will get an extra "brain" to give it a lot of expandability optio
 
 ### New Robot Parts
 * [Creating Robot Parts](https://github.com/HU-ICT-LAB/RobotWars/wiki/Creating-our-own-extra-parts-for-the-S1-overview)
+
+## Github information
+* [Our Github Branch Protection.](https://github.com/HU-ICT-LAB/RobotWars/wiki/Github-Branch-Protection)
+* [Basic Github Knowledge.](https://github.com/HU-ICT-LAB/RobotWars/wiki/Learning-how-to-use-Github)
+
 ## Stakeholders
-[Stakeholders analysis](https://github.com/HU-ICT-LAB/RobotWars/wiki/Stakeholders-analysis).
+* [Stakeholders Analysis](https://github.com/HU-ICT-LAB/RobotWars/wiki/Stakeholders-analysis).
 
 ## Extra
 ***Work in progress** means that we are still physically working on and researching that part of the project.
