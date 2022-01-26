@@ -39,3 +39,6 @@ We had found another python api framework made by a community member that looked
 | ----------- | ----------- |
 | Has pre-made programs | Maintained by only 1 person|
 | Framework has nice to have features| 1 version outdated  |
+
+# Related Issues
+Issues: [#49](../issues/#49)
