@@ -35,6 +35,9 @@ During the project of 2021 we used the following hardware for powering the Jetso
 > **Current:** 3A 
 > **Performance:** 15 W
 
+# Sources
+
+Power Management for Jetson Nano and Jetson TX1 Devices. (2021, August 3). Docs.Nvidia.Com/Jetson. Retrieved 26 January 2022, from https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/power_management_nano.html#wwpID0E02K0HA.
 
 ## Related issues
 **Issues:** [#45](../issues/45)
