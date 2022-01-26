@@ -112,5 +112,15 @@ clone3: permission denied: unknown.
 
 **Fix:** The fix is to add the USB addressed to the "docker run" command with the '--device' tag (The docker run command is called within the previously created .sh shellscript). Info can be found in the following [thread](https://stackoverflow.com/questions/24225647/docker-a-way-to-give-access-to-a-host-usb-or-serial-device) 
 
+# Sources
+
+D. (2021). GitHub - dusty-nv/jetson-containers: Machine Learning Containers for NVIDIA Jetson and JetPack-L4T. GitHub. Retrieved 26 January 2022, from https://github.com/dusty-nv/jetson-containers
+
+Docker - a way to give access to a host USB or serial device? (2014, June 15). Stack Overflow. Retrieved 26 January 2022, from https://stackoverflow.com/questions/24225647/docker-a-way-to-give-access-to-a-host-usb-or-serial-device
+
+ROS 2 Documentation — ROS 2 Documentation: Foxy documentation. (2022). Docs.Ros.Org. Retrieved 26 January 2022, from https://docs.ros.org/en/foxy/index.htmlSimic, 
+
+S. (2021, September 13). Docker Image vs Container: The Major Differences. Knowledge Base by phoenixNAP. Retrieved 26 January 2022, from https://phoenixnap.com/kb/docker-image-vs-container#ftoc-heading-1
+
 # Related issues
 **Issues:** [#76](../issues/76), [#124](../issues/124)
