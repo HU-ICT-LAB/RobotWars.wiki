@@ -17,7 +17,7 @@ One proposition for the reward function would be to use the data (state) from th
 
 The current events that are possible to be used are:
 
-- Robot getting hit [determined from event data]
+- Robot getting hit [determined by event and robot data]
 - Robot hitting another robot succesfully [determined by event and robot data]
 - Robot shooting while missing [determined by event and robot data]
 
@@ -27,7 +27,20 @@ Each event should be judged as follows respectively, including a short argumenta
 - +10, succesfully hitting a robot should be rewarded, as it is one of the goals of having an autonomous robot.
 - -1, we want the robot to shoot as little as possible, as it makes little sense.
 
-Future revisions of this reward function may also include movement related rewards.
+## Pseudocode
+
+Using the data and goals outlined below, a function for realizing this endgoal could be achieved, detailed below.
+Minor abstraction has been implemented in the pseudocode below to allow for a degree of freedom when organising the state tuple. In an actual implementation these rules should be replaced with proper bool checking on indices of the state tuple.
+
+```python
+def rewardfunction(state):
+    if state[self_hit] and state[event_robot_hit]:
+        return -10
+    if state[firing] and state[event_robot_hit]:
+        return +10
+    if state[firing] and not state[event_robot_hit]:
+        return -1
+```
 
 # Sources
 
