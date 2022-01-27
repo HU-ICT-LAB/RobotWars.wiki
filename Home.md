@@ -48,14 +48,13 @@ The RoboMaster will get an extra "brain" to give it a lot of expandability optio
 
 ### NVIDIA Jetson Nano 
 * [Guide on ROS2 on Jetson Nano using Docker image](https://github.com/HU-ICT-LAB/RobotWars/wiki/Docker-and-ROS2-on-NVIDIA-Jetson-Nano).
-* [ROS2 S1 module code explained](https://github.com/HU-ICT-LAB/RobotWars/wiki/ROS2-S1-module-code-explained)
+* [ROS2 S1-module code explained](https://github.com/HU-ICT-LAB/RobotWars/wiki/ROS2-S1-module-code-explained)
 * [Hardware interface](https://github.com/HU-ICT-LAB/RobotWars/wiki/NVIDIA-Jetson-Nano-hardware-interface#sources).
 * [Powering an NVIDIA Jetson Nano 2GB using a mobile power source](https://github.com/HU-ICT-LAB/RobotWars/wiki/Powering-an-NVIDIA-Jetson-Nano-2GB-using-a-mobile-power-source).
 
 
 
 ### Other 
-* [Guide on installing and testing the ROS2 framework on a microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/Guide-on-installing-and-testing-the-ROS2-framework-on-a-microcontroller).
 * [Controlling the RoboMaster with an External Microcontroller](https://github.com/HU-ICT-LAB/RobotWars/wiki/Controlling-the-RoboMaster-with-an-External-Microcontroller).
 * [Reading Camera Input from RoboMaster S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Reading-Camera-Input-from-RoboMaster-S1).
 * [RoboMaster S1 movement capabilities.](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMaster-S1-movement-capabilities.).
