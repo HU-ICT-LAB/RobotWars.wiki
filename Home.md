@@ -65,7 +65,7 @@ The RoboMaster will get an extra "brain" to give it a lot of expandability optio
 * [Creating Robot Parts](https://github.com/HU-ICT-LAB/RobotWars/wiki/Creating-our-own-extra-parts-for-the-S1-overview)
 
 ## Github information
-* [Our Github Branch Protection.](https://github.com/HU-ICT-LAB/RobotWars/wiki/Github-Branch-Protection)
+* [Our Github Branch Protection, Naming and structure.](https://github.com/HU-ICT-LAB/RobotWars/wiki/Github-Branch-Protection,-Naming-And-Structure)
 * [Basic Github Knowledge.](https://github.com/HU-ICT-LAB/RobotWars/wiki/Learning-how-to-use-Github)
 
 ## Stakeholders
