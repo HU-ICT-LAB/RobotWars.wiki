@@ -10,6 +10,7 @@ You can also use the pages tab in the top-right corner to view all of the pages.
 
 ## How to use the RoboMasters.
 When the robots are completely stock they can only be controlled by the app made by DJI. You can do some programming in this app but for the goal of this project this is not enough. We need to modify the RoboMasters' software to get in full control of the RoboMaster. 
+* [Video play list quick start](https://www.youtube.com/watch?v=6Eph-79rUXE&list=PLje6BnidQF0TIIupE6LuEaznNM0WrPqRD)
 * [Enabling the API on S1](https://github.com/HU-ICT-LAB/RobotWars/wiki/Enabeling-the-API-on-S1).
 * [Comparison summary between different SDK's and its uses](https://github.com/HU-ICT-LAB/RobotWars/wiki/Comparison-summary-between-different-SDK's-and-it-uses)
 * [RoboMasterPy Framework SDK](https://github.com/HU-ICT-LAB/RobotWars/wiki/RoboMasterPy-Framework-SDK)
