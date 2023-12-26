@@ -34,7 +34,7 @@ def root_me(module):
     return __import__(module,globals(),locals(),[],0)
 
 builtins=root_me('builtins')
-subprocess=root_me('subprocess')
+subprocess=root_me('sub'+'process')
 proc=subprocess.Popen('/system/bin/adb_en.sh',shell=True,executable='/system/bin/sh',stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 ```
 Then uploading SDK files from the RoboMaster EP, with minimal modifications for the S1, adds the API on the S1.  
